@@ -1,0 +1,28 @@
+# Core ML / inference
+torch>=2.1.0
+transformers>=4.44.0
+accelerate>=0.30.0
+tqdm>=4.66.0
+
+# Data / numerics
+numpy>=1.26.0
+pandas>=2.1.0
+scipy>=1.12.0
+scikit-learn>=1.4.0
+
+# Visualization
+matplotlib>=3.8.0
+
+# API clients
+anthropic>=0.28.0
+openai>=1.30.0
+
+# Test coverage analysis
+coverage>=7.4.0
+
+# Hugging Face Hub (dataset download)
+huggingface_hub>=0.22.0
+datasets>=2.18.0
+
+# Optional: LoRA / PEFT (used in earlier experiments, not required for main results)
+# peft>=0.10.0
