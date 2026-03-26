@@ -1,0 +1,116 @@
+\documentclass{article}
+\usepackage[margin=0.9in]{geometry}
+\usepackage{booktabs}
+\usepackage{colortbl}
+\usepackage{xcolor}
+\usepackage{array}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+
+\definecolor{cleanrow}{RGB}{230,255,230}
+\definecolor{mixedrow}{RGB}{255,245,220}
+
+\begin{document}
+\small
+
+% ─────────────────────────────────────────────────────────
+% TABLE 1 — Per-task cross-model consistent F→P flips
+% ─────────────────────────────────────────────────────────
+\begin{table*}[ht]
+\centering
+\caption{LCB problems on which US mutations caused a Fail$\to$Pass transition in \textbf{at least 2 models} (out of 9 evaluated), sorted by number of models helped. \colorbox{cleanrow}{Green rows}: no model was harmed (unambiguously better prompt). \colorbox{mixedrow}{Yellow rows}: at least one model also flipped Pass$\to$Fail. F$\to$P = number of models gaining a pass; P$\to$F = number of models losing a pass; Net = F$\to$P $-$ P$\to$F.}
+\label{tab:us_consistent_f2p}
+\begin{tabular}{llrrrp{5.2cm}}
+\toprule
+\textbf{Task} & \textbf{Constraint Type} & \textbf{F$\to$P} & \textbf{P$\to$F} & \textbf{Net} & \textbf{Constraint Removed} \\
+\midrule
+
+\rowcolor{cleanrow}
+abc361\_b & input\_format   & 3 & 0 & $+3$ & \textit{All input values are integers.} \\
+abc319\_b & size\_bound     & 3 & 1 & $+2$ & $1 \leq N \leq 1000$ \\
+\rowcolor{mixedrow}
+abc389\_b & value\_range    & 3 & 1 & $+2$ & $2 \leq X \leq 3\times10^{18}$ \\
+\midrule
+
+\rowcolor{cleanrow}
+abc398\_c & size\_bound     & 2 & 0 & $+2$ & $1 \leq N \leq 3\times10^5$ \\
+\rowcolor{cleanrow}
+abc393\_b & size\_bound     & 2 & 0 & $+2$ & string length $\in [3, 100]$ \\
+\rowcolor{cleanrow}
+arc194\_d & size\_bound     & 2 & 0 & $+2$ & $1 \leq N \leq 5000$ \\
+\rowcolor{cleanrow}
+abc322\_c & size\_bound     & 2 & 0 & $+2$ & $1 \leq M \leq N \leq 2\times10^5$ \\
+\rowcolor{cleanrow}
+abc302\_a & value\_range    & 2 & 0 & $+2$ & $1 \leq A, B \leq 10^{18}$ \\
+\rowcolor{cleanrow}
+abc344\_d & value\_range    & 2 & 0 & $+2$ & $A_i \in [1, 10]$ \\
+\rowcolor{cleanrow}
+abc367\_g & value\_range    & 2 & 0 & $+2$ & $A_i < 2^{20}$ (+ XOR definition) \\
+\rowcolor{cleanrow}
+abc341\_b & value\_range    & 2 & 0 & $+2$ & $1 \leq T_i \leq S_i \leq 10^9$ \\
+\rowcolor{cleanrow}
+abc369\_b & value\_range    & 2 & 0 & $+2$ & $1 \leq A_i \leq 100$ \\
+\rowcolor{cleanrow}
+abc400\_a & value\_range    & 2 & 0 & $+2$ & $A \in [1, 400]$ \\
+\rowcolor{cleanrow}
+3507      & value\_range    & 2 & 0 & $+2$ & $1 \leq l \leq r \leq 10^9$ \\
+\rowcolor{cleanrow}
+3426      & input\_format   & 2 & 0 & $+2$ & \textit{s is a valid entry/exit sequence} \\
+\rowcolor{cleanrow}
+abc339\_a & input\_format   & 2 & 0 & $+2$ & \texttt{..} $\to$ \texttt{.} (character escape issue) \\
+\midrule
+
+\rowcolor{mixedrow}
+abc386\_a & value\_range    & 2 & 1 & $+1$ & $1 \leq A,B,C,D \leq 13$ \\
+\rowcolor{mixedrow}
+abc342\_d & value\_range    & 2 & 1 & $+1$ & $0 \leq A_i \leq 2\times10^5$ \\
+\rowcolor{mixedrow}
+abc327\_b & value\_range    & 2 & 1 & $+1$ & $1 \leq B \leq 10^{18}$ \\
+\rowcolor{mixedrow}
+3034      & value\_range    & 2 & 1 & $+1$ & $1 \leq \textit{start}_i \leq \textit{end}_i \leq 100$ \\
+\rowcolor{mixedrow}
+arc195\_a & size\_bound     & 2 & 1 & $+1$ & $1 \leq M \leq N \leq 2\times10^5$ \\
+\rowcolor{mixedrow}
+abc336\_a & size\_bound     & 2 & 1 & $+1$ & $1 \leq N \leq 2024$ \\
+\rowcolor{mixedrow}
+abc307\_b & uniqueness      & 2 & 1 & $+1$ & \textit{All } $S_i$ \textit{ are distinct.} \\
+\rowcolor{mixedrow}
+abc388\_b & input\_format   & 2 & 1 & $+1$ & \textit{All input values are integers.} \\
+\rowcolor{mixedrow}
+arc185\_c & output\_format  & 2 & 1 & $+1$ & output format desc.\ + $1 \leq i < j < k \leq N$ \\
+\rowcolor{mixedrow}
+arc192\_a & size\_bound     & 2 & 2 & $\phantom{+}0$ & $3 \leq N \leq 200000$ \\
+\rowcolor{mixedrow}
+abc347\_c & ordering        & 2 & 3 & $-1$ & $1 \leq D_1 < D_2 < \cdots < D_N \leq 10^9$ \\
+
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\medskip
+
+% ─────────────────────────────────────────────────────────
+% TABLE 2 — Summary by constraint type
+% ─────────────────────────────────────────────────────────
+\begin{table}[ht]
+\centering
+\caption{Aggregated Fail$\to$Pass signal across 27 consistently flipped LCB problems, broken down by the type of constraint removed. ``Clean tasks'' are problems where no model was harmed. Total F$\to$P and P$\to$F aggregate across all model–task pairs.}
+\label{tab:us_by_constraint_type}
+\begin{tabular}{lrrrr}
+\toprule
+\textbf{Constraint Type} & \textbf{Tasks} & \textbf{Clean} & \textbf{Total F$\to$P} & \textbf{Total P$\to$F} \\
+\midrule
+value\_range   & 12 &  7 & 25 &  5 \\
+size\_bound    &  8 &  4 & 17 &  5 \\
+input\_format  &  4 &  3 &  9 &  1 \\
+uniqueness     &  1 &  0 &  2 &  1 \\
+output\_format &  1 &  0 &  2 &  1 \\
+ordering       &  1 &  0 &  2 &  3 \\
+\midrule
+\textbf{Total} & \textbf{27} & \textbf{14} & \textbf{57} & \textbf{16} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\end{document}

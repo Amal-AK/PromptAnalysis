@@ -1,0 +1,52 @@
+\documentclass{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{booktabs}
+\usepackage{colortbl}
+\usepackage{xcolor}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+
+\begin{document}
+\small
+
+\begin{table}[ht]
+\centering
+\caption{Cross-model consistent Fail$\to$Pass flip statistics on LCB under LV (lexical vagueness, 10 models) and US (underspecification, 9 models) mutations. A flip is ``consistent'' if it occurs in at least 2 models. ``Clean'' tasks are those where no model flipped P$\to$F.}
+\label{tab:lv_us_f2p_stats}
+\begin{tabular}{lrr}
+\toprule
+\textbf{Statistic} & \textbf{LV} & \textbf{US} \\
+\midrule
+\multicolumn{3}{l}{\textit{Task-level counts}} \\
+\midrule
+Tasks with F$\to$P in $\geq$2 models       & 69 & 27 \\
+\quad Clean (P$\to$F\,=\,0)               & 33 & 14 \\
+\quad Mixed (P$\to$F\,$\geq$\,1)          & 36 & 13 \\
+Tasks with F$\to$P in $\geq$3 models       & 15 &  3 \\
+Tasks with F$\to$P in $\geq$4 models       &  1 &  0 \\
+\midrule
+\multicolumn{3}{l}{\textit{Model--task pair counts (consistent tasks only)}} \\
+\midrule
+Total F$\to$P pairs                        & 154 & 57 \\
+Total P$\to$F pairs                        &  50 & 16 \\
+Net                                        & $+104$ & $+41$ \\
+F$\to$P\,/\,P$\to$F ratio                 & 3.08 & 3.56 \\
+\midrule
+\multicolumn{3}{l}{\textit{Dominant change / constraint type removed (tasks, \%)}} \\
+\midrule
+Terminology / variable rename              & 33\ (48\%) & --- \\
+Task description rephrasing               & 27\ (39\%) & --- \\
+I/O description change                    &  6\ \ (9\%) & --- \\
+Domain noun substitution                  &  2\ \ (3\%) & --- \\
+Value range removed                       & ---        & 12\ (44\%) \\
+Size bound removed                        & ---        &  8\ (30\%) \\
+Input format constraint removed           & ---        &  4\ (15\%) \\
+Uniqueness / ordering / other             & ---        &  3\ (11\%) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\bigskip

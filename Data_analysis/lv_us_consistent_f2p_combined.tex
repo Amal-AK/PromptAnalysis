@@ -1,0 +1,254 @@
+\documentclass{article}
+\usepackage[margin=0.9in]{geometry}
+\usepackage{booktabs}
+\usepackage{colortbl}
+\usepackage{xcolor}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{longtable}
+
+\definecolor{cleanrow}{RGB}{230,255,230}
+\definecolor{mixedrow}{RGB}{255,245,220}
+\definecolor{lvsec}{RGB}{220,235,255}
+\definecolor{ussec}{RGB}{255,235,220}
+
+\begin{document}
+\small
+
+% ─────────────────────────────────────────────────────────
+% TABLE — Combined LV and US cross-model consistent F→P
+% ─────────────────────────────────────────────────────────
+\begin{longtable}{llllrrrp{3.8cm}}
+\caption{LCB problems on which LV or US mutations caused a Fail$\to$Pass transition in \textbf{at least 2 models}, sorted by mutation type then number of models helped. \colorbox{cleanrow}{Green}: no model harmed (P$\to$F\,=\,0). \colorbox{mixedrow}{Yellow}: at least one model also flipped P$\to$F. F$\to$P and P$\to$F count models out of 10 (LV) or 9 (US).}
+\label{tab:lv_us_consistent_f2p} \\
+\toprule
+\textbf{Mut.} & \textbf{Task} & \textbf{Change Type} & \textbf{F$\to$P} & \textbf{P$\to$F} & \textbf{Net} & \textbf{What Changed / Removed} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Mut.} & \textbf{Task} & \textbf{Change Type} & \textbf{F$\to$P} & \textbf{P$\to$F} & \textbf{Net} & \textbf{What Changed / Removed} \\
+\midrule
+\endhead
+\midrule \multicolumn{7}{r}{\textit{Continued\ldots}} \\
+\endfoot
+\bottomrule
+\endlastfoot
+
+% ══════════════════════════════════════════════════════
+% LV SECTION
+% ══════════════════════════════════════════════════════
+\multicolumn{7}{l}{\cellcolor{lvsec}\textbf{LV — Lexical Vagueness mutations (10 models, 69 tasks with F$\to$P $\geq$ 2)}} \\
+\midrule
+
+\rowcolor{mixedrow}
+LV & 2873         & terminology/rename & 4 & 1 & $+3$ & ``gather\_pairs'' routine; ``prime pair'' rename \\
+\rowcolor{cleanrow}
+LV & arc188\_b    & terminology/rename & 3 & 0 & $+3$ & variable/term renames throughout \\
+\rowcolor{cleanrow}
+LV & abc342\_d    & terminology/rename & 3 & 0 & $+3$ & ``sequence'' $\to$ ``list of values''; ``square number'' $\to$ ``square'' \\
+\rowcolor{cleanrow}
+LV & abc398\_c    & task\_description  & 3 & 0 & $+3$ & task phrasing generalised \\
+\rowcolor{cleanrow}
+LV & abc344\_c    & terminology/rename & 3 & 0 & $+3$ & key variable/domain terms renamed \\
+\rowcolor{cleanrow}
+LV & abc349\_a    & terminology/rename & 3 & 0 & $+3$ & variable names changed \\
+\rowcolor{cleanrow}
+LV & abc308\_c    & io\_description    & 3 & 0 & $+3$ & I/O description rephrased \\
+\rowcolor{mixedrow}
+LV & abc371\_a    & io\_description    & 3 & 1 & $+2$ & output format description changed \\
+\rowcolor{mixedrow}
+LV & abc333\_b    & task\_description  & 3 & 1 & $+2$ & task goal rephrased \\
+\rowcolor{mixedrow}
+LV & abc399\_c    & domain\_noun       & 3 & 1 & $+2$ & domain nouns substituted \\
+\rowcolor{mixedrow}
+LV & abc357\_a    & task\_description  & 3 & 1 & $+2$ & task phrasing softened \\
+\rowcolor{mixedrow}
+LV & abc396\_f    & terminology/rename & 3 & 1 & $+2$ & function/variable names changed \\
+\rowcolor{mixedrow}
+LV & abc391\_f    & terminology/rename & 3 & 2 & $+1$ & key terms renamed \\
+\rowcolor{mixedrow}
+LV & abc314\_d    & terminology/rename & 3 & 2 & $+1$ & variable renames \\
+\rowcolor{mixedrow}
+LV & abc388\_b    & task\_description  & 3 & 2 & $+1$ & task description generalised \\
+\rowcolor{cleanrow}
+LV & abc365\_e    & terminology/rename & 2 & 0 & $+2$ & term renames \\
+\rowcolor{cleanrow}
+LV & abc372\_e    & terminology/rename & 2 & 0 & $+2$ & variable renames \\
+\rowcolor{cleanrow}
+LV & 1883\_B      & terminology/rename & 2 & 0 & $+2$ & variable/term renames \\
+\rowcolor{cleanrow}
+LV & abc318\_b    & io\_description    & 2 & 0 & $+2$ & I/O description changed \\
+\rowcolor{cleanrow}
+LV & abc400\_e    & task\_description  & 2 & 0 & $+2$ & task phrasing generalised \\
+\rowcolor{cleanrow}
+LV & 2728         & terminology/rename & 2 & 0 & $+2$ & variable/term renames \\
+\rowcolor{cleanrow}
+LV & abc374\_c    & task\_description  & 2 & 0 & $+2$ & task description rephrased \\
+\rowcolor{cleanrow}
+LV & abc337\_c    & terminology/rename & 2 & 0 & $+2$ & variable renames \\
+\rowcolor{cleanrow}
+LV & 3411         & terminology/rename & 2 & 0 & $+2$ & term/variable renames \\
+\rowcolor{cleanrow}
+LV & abc367\_a    & task\_description  & 2 & 0 & $+2$ & task phrasing changed \\
+\rowcolor{cleanrow}
+LV & arc182\_e    & terminology/rename & 2 & 0 & $+2$ & variable renames \\
+\rowcolor{cleanrow}
+LV & abc367\_f    & terminology/rename & 2 & 0 & $+2$ & variable renames \\
+\rowcolor{cleanrow}
+LV & abc339\_a    & io\_description    & 2 & 0 & $+2$ & \texttt{..} $\to$ \texttt{.} (character escaping) \\
+\rowcolor{cleanrow}
+LV & abc335\_b    & terminology/rename & 2 & 0 & $+2$ & term renames \\
+\rowcolor{cleanrow}
+LV & abc303\_a    & terminology/rename & 2 & 0 & $+2$ & variable renames \\
+\rowcolor{cleanrow}
+LV & abc368\_b    & terminology/rename & 2 & 0 & $+2$ & term renames \\
+\rowcolor{cleanrow}
+LV & 3676         & task\_description  & 2 & 0 & $+2$ & task phrasing generalised \\
+\rowcolor{cleanrow}
+LV & abc359\_b    & terminology/rename & 2 & 0 & $+2$ & variable renames \\
+\rowcolor{cleanrow}
+LV & abc378\_b    & other              & 2 & 0 & $+2$ & minor phrasing change \\
+\rowcolor{cleanrow}
+LV & abc355\_d    & task\_description  & 2 & 0 & $+2$ & task description rephrased \\
+\rowcolor{cleanrow}
+LV & abc348\_c    & task\_description  & 2 & 0 & $+2$ & task goal rephrased \\
+\rowcolor{cleanrow}
+LV & abc389\_f    & task\_description  & 2 & 0 & $+2$ & task phrasing changed \\
+\rowcolor{cleanrow}
+LV & abc302\_e    & terminology/rename & 2 & 0 & $+2$ & variable renames \\
+\rowcolor{cleanrow}
+LV & abc344\_d    & task\_description  & 2 & 0 & $+2$ & task description generalised \\
+\rowcolor{cleanrow}
+LV & arc196\_a    & terminology/rename & 2 & 0 & $+2$ & term renames \\
+\rowcolor{cleanrow}
+LV & 3507         & task\_description  & 2 & 0 & $+2$ & task phrasing changed \\
+\rowcolor{cleanrow}
+LV & abc363\_a    & task\_description  & 2 & 0 & $+2$ & task description rephrased \\
+\rowcolor{mixedrow}
+LV & abc360\_b    & task\_description  & 2 & 1 & $+1$ & task phrasing generalised \\
+\rowcolor{mixedrow}
+LV & abc307\_b    & task\_description  & 2 & 1 & $+1$ & task description changed \\
+\rowcolor{mixedrow}
+LV & abc328\_c    & terminology/rename & 2 & 1 & $+1$ & variable renames \\
+\rowcolor{mixedrow}
+LV & abc363\_b    & io\_description    & 2 & 1 & $+1$ & I/O description changed \\
+\rowcolor{mixedrow}
+LV & abc344\_b    & terminology/rename & 2 & 1 & $+1$ & term renames \\
+\rowcolor{mixedrow}
+LV & abc341\_e    & terminology/rename & 2 & 1 & $+1$ & variable renames \\
+\rowcolor{mixedrow}
+LV & abc326\_b    & task\_description  & 2 & 1 & $+1$ & task phrasing softened \\
+\rowcolor{mixedrow}
+LV & arc181\_d    & terminology/rename & 2 & 1 & $+1$ & term renames \\
+\rowcolor{mixedrow}
+LV & abc357\_b    & terminology/rename & 2 & 1 & $+1$ & variable/term renames \\
+\rowcolor{mixedrow}
+LV & abc386\_c    & task\_description  & 2 & 1 & $+1$ & task description rephrased \\
+\rowcolor{mixedrow}
+LV & abc332\_a    & terminology/rename & 2 & 1 & $+1$ & variable renames \\
+\rowcolor{mixedrow}
+LV & abc301\_d    & terminology/rename & 2 & 1 & $+1$ & term renames \\
+\rowcolor{mixedrow}
+LV & arc185\_c    & terminology/rename & 2 & 1 & $+1$ & variable renames \\
+\rowcolor{mixedrow}
+LV & abc371\_e    & terminology/rename & 2 & 1 & $+1$ & variable renames \\
+\rowcolor{mixedrow}
+LV & abc304\_c    & task\_description  & 2 & 1 & $+1$ & task phrasing changed \\
+\rowcolor{mixedrow}
+LV & arc194\_e    & task\_description  & 2 & 1 & $+1$ & task description generalised \\
+\rowcolor{mixedrow}
+LV & abc400\_a    & io\_description    & 2 & 1 & $+1$ & I/O description changed \\
+\rowcolor{mixedrow}
+LV & abc366\_a    & task\_description  & 2 & 2 & $\phantom{+}0$ & task phrasing changed \\
+\rowcolor{mixedrow}
+LV & abc386\_f    & task\_description  & 2 & 2 & $\phantom{+}0$ & task description generalised \\
+\rowcolor{mixedrow}
+LV & abc346\_c    & terminology/rename & 2 & 2 & $\phantom{+}0$ & variable renames \\
+\rowcolor{mixedrow}
+LV & abc302\_d    & task\_description  & 2 & 2 & $\phantom{+}0$ & task phrasing changed \\
+\rowcolor{mixedrow}
+LV & arc195\_a    & terminology/rename & 2 & 2 & $\phantom{+}0$ & term renames \\
+\rowcolor{mixedrow}
+LV & abc339\_b    & domain\_noun       & 2 & 2 & $\phantom{+}0$ & domain nouns substituted \\
+\rowcolor{mixedrow}
+LV & abc325\_c    & task\_description  & 2 & 2 & $\phantom{+}0$ & task description changed \\
+\rowcolor{mixedrow}
+LV & abc347\_c    & task\_description  & 2 & 2 & $\phantom{+}0$ & task phrasing generalised \\
+\rowcolor{mixedrow}
+LV & abc321\_d    & task\_description  & 2 & 2 & $\phantom{+}0$ & task description rephrased \\
+\rowcolor{mixedrow}
+LV & abc386\_a    & task\_description  & 2 & 3 & $-1$ & task phrasing changed \\
+
+\midrule
+% ══════════════════════════════════════════════════════
+% US SECTION
+% ══════════════════════════════════════════════════════
+\multicolumn{7}{l}{\cellcolor{ussec}\textbf{US — Underspecification mutations (9 models, 27 tasks with F$\to$P $\geq$ 2)}} \\
+\midrule
+
+\rowcolor{cleanrow}
+US & abc361\_b    & input\_format   & 3 & 0 & $+3$ & \textit{All input values are integers.} \\
+\rowcolor{mixedrow}
+US & abc319\_b    & size\_bound     & 3 & 1 & $+2$ & $1 \leq N \leq 1000$ \\
+\rowcolor{mixedrow}
+US & abc389\_b    & value\_range    & 3 & 1 & $+2$ & $2 \leq X \leq 3\times10^{18}$ \\
+\rowcolor{cleanrow}
+US & abc398\_c    & size\_bound     & 2 & 0 & $+2$ & $1 \leq N \leq 3\times10^5$ \\
+\rowcolor{cleanrow}
+US & abc393\_b    & size\_bound     & 2 & 0 & $+2$ & string length $\in [3,100]$ \\
+\rowcolor{cleanrow}
+US & arc194\_d    & size\_bound     & 2 & 0 & $+2$ & $1 \leq N \leq 5000$ \\
+\rowcolor{cleanrow}
+US & abc322\_c    & size\_bound     & 2 & 0 & $+2$ & $1 \leq M \leq N \leq 2\times10^5$ \\
+\rowcolor{cleanrow}
+US & abc302\_a    & value\_range    & 2 & 0 & $+2$ & $1 \leq A,B \leq 10^{18}$ \\
+\rowcolor{cleanrow}
+US & abc344\_d    & value\_range    & 2 & 0 & $+2$ & $A_i \in [1,10]$ \\
+\rowcolor{cleanrow}
+US & abc367\_g    & value\_range    & 2 & 0 & $+2$ & $A_i < 2^{20}$ (+ XOR definition) \\
+\rowcolor{cleanrow}
+US & abc341\_b    & value\_range    & 2 & 0 & $+2$ & $1 \leq T_i \leq S_i \leq 10^9$ \\
+\rowcolor{cleanrow}
+US & abc369\_b    & value\_range    & 2 & 0 & $+2$ & $1 \leq A_i \leq 100$ \\
+\rowcolor{cleanrow}
+US & abc400\_a    & value\_range    & 2 & 0 & $+2$ & $A \in [1,400]$ \\
+\rowcolor{cleanrow}
+US & 3507         & value\_range    & 2 & 0 & $+2$ & $1 \leq l \leq r \leq 10^9$ \\
+\rowcolor{cleanrow}
+US & 3426         & input\_format   & 2 & 0 & $+2$ & \textit{s is a valid entry/exit sequence} \\
+\rowcolor{cleanrow}
+US & abc339\_a    & input\_format   & 2 & 0 & $+2$ & \texttt{..} $\to$ \texttt{.} (character escape) \\
+\rowcolor{mixedrow}
+US & abc386\_a    & value\_range    & 2 & 1 & $+1$ & $1 \leq A,B,C,D \leq 13$ \\
+\rowcolor{mixedrow}
+US & abc342\_d    & value\_range    & 2 & 1 & $+1$ & $0 \leq A_i \leq 2\times10^5$ \\
+\rowcolor{mixedrow}
+US & abc327\_b    & value\_range    & 2 & 1 & $+1$ & $1 \leq B \leq 10^{18}$ \\
+\rowcolor{mixedrow}
+US & 3034         & value\_range    & 2 & 1 & $+1$ & $1 \leq \mathit{start}_i \leq \mathit{end}_i \leq 100$ \\
+\rowcolor{mixedrow}
+US & arc195\_a    & size\_bound     & 2 & 1 & $+1$ & $1 \leq M \leq N \leq 2\times10^5$ \\
+\rowcolor{mixedrow}
+US & abc336\_a    & size\_bound     & 2 & 1 & $+1$ & $1 \leq N \leq 2024$ \\
+\rowcolor{mixedrow}
+US & abc307\_b    & uniqueness      & 2 & 1 & $+1$ & \textit{All } $S_i$ \textit{ are distinct.} \\
+\rowcolor{mixedrow}
+US & abc388\_b    & input\_format   & 2 & 1 & $+1$ & \textit{All input values are integers.} \\
+\rowcolor{mixedrow}
+US & arc185\_c    & output\_format  & 2 & 1 & $+1$ & output format desc.\ + $1 \leq i < j < k \leq N$ \\
+\rowcolor{mixedrow}
+US & arc192\_a    & size\_bound     & 2 & 2 & $\phantom{+}0$ & $3 \leq N \leq 200000$ \\
+\rowcolor{mixedrow}
+US & abc347\_c    & ordering        & 2 & 3 & $-1$ & $D_1 < D_2 < \cdots < D_N \leq 10^9$ \\
+
+\midrule
+% ── Aggregate footer ──
+\multicolumn{3}{l}{\textbf{LV total} (69 tasks, 10 models)} & \textbf{154} & \textbf{50} & \textbf{$+104$} & clean tasks: 33 \\
+\multicolumn{3}{l}{\textbf{US total} (27 tasks, 9 models)}  & \textbf{57}  & \textbf{16} & \textbf{$+41$}  & clean tasks: 14 \\
+
+\end{longtable}
+
+\end{document}

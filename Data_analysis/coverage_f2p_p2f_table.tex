@@ -1,0 +1,50 @@
+% Coverage comparison between F→P and P→F flip cases on LiveCodeBench.
+% Measured with coverage.py (branch=True) across 10 models × 3 mutation types.
+%
+% Metric definitions:
+%   Mean line cov  : mean fraction of executable statements in the generated solution
+%                    executed by at least one test input (coverage.py "percent_covered").
+%   Median line cov: median of the same per-solution line coverage distribution.
+%   Mean branch cov: mean fraction of conditional branch outcomes (both the True and
+%                    False arm of every if/while/try/except) exercised by the test suite.
+%                    A line can be fully covered while only one branch arm is taken,
+%                    so branch coverage is structurally lower than line coverage.
+%   Fully covered  : fraction of solutions for which all executable lines are reached
+%                    (line coverage = 100\%).
+%   $<$80\% line   : fraction of solutions with line coverage below 80\%, i.e.\ the
+%                    tail of poorly-covered solutions.
+%
+\begin{table}[t]
+\centering
+\caption{%
+  Test-suite coverage of passing solutions for F$\to$P and P$\to$F flip cases
+  on LiveCodeBench (10 models, 3 mutation types).
+  \emph{Line coverage}: fraction of executable statements reached by at least one test.
+  \emph{Branch coverage}: fraction of conditional branch outcomes (true/false arms)
+  exercised; structurally lower than line coverage since a covered line may take
+  only one branch.
+  If F$\to$P flips were false positives caused by weak tests, their coverage
+  would be markedly lower than P$\to$F; the near-identical values across all
+  metrics and mutation types rule this out.%
+}
+\label{tab:coverage_f2p_p2f}
+\resizebox{\linewidth}{!}{%
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{l rr rr rr}
+\toprule
+ & \multicolumn{2}{c}{\textbf{LV}}
+ & \multicolumn{2}{c}{\textbf{US}}
+ & \multicolumn{2}{c}{\textbf{All}} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+\textbf{Metric}
+ & \textbf{F$\to$P} & \textbf{P$\to$F}
+ & \textbf{F$\to$P} & \textbf{P$\to$F}
+ & \textbf{F$\to$P} & \textbf{P$\to$F} \\
+\midrule
+$N$                             & 411  & 429  & 294  & 387  & 1001 & 1154 \\
+Mean line cov.\ (\%)            & 91.8 & 92.7 & 90.8 & 90.8 & 91.2 & 91.9 \\
+Median line cov.\ (\%)          & 95.9 & 95.8 & 95.7 & 94.4 & 95.7 & 95.5 \\
+Mean branch cov.\ (\%)          & 83.7 & 84.9 & 83.0 & 83.6 & 83.4 & 84.5 \\
+\bottomrule
+\end{tabular}}
+\end{table}

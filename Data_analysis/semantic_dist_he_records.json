@@ -1,0 +1,1469 @@
+[
+  {
+    "task_id": "HumanEval/0",
+    "orig_pass_rate": 1.0,
+    "lv_pass_rate": 1.0,
+    "effect": 0.0,
+    "n_models": 10,
+    "edit_dist": 0.5765199161425576,
+    "tfidf_dist": 0.5326030450856508
+  },
+  {
+    "task_id": "HumanEval/1",
+    "orig_pass_rate": 0.6,
+    "lv_pass_rate": 0.5,
+    "effect": 0.09999999999999998,
+    "n_models": 10,
+    "edit_dist": 0.6654275092936803,
+    "tfidf_dist": 0.4328133316207158
+  },
+  {
+    "task_id": "HumanEval/2",
+    "orig_pass_rate": 0.9,
+    "lv_pass_rate": 1.0,
+    "effect": -0.09999999999999998,
+    "n_models": 10,
+    "edit_dist": 0.7467889908256881,
+    "tfidf_dist": 0.6483017935451367
+  },
+  {
+    "task_id": "HumanEval/3",
+    "orig_pass_rate": 1.0,
+    "lv_pass_rate": 1.0,
+    "effect": 0.0,
+    "n_models": 10,
+    "edit_dist": 0.5542521994134897,
+    "tfidf_dist": 0.6612226330666706
+  },
+  {
+    "task_id": "HumanEval/4",
+    "orig_pass_rate": 0.9,
+    "lv_pass_rate": 0.8,
+    "effect": 0.09999999999999998,
+    "n_models": 10,
+    "edit_dist": 0.7451612903225806,
+    "tfidf_dist": 0.5766705035174586
+  },
+  {
+    "task_id": "HumanEval/5",
+    "orig_pass_rate": 1.0,
+    "lv_pass_rate": 0.8,
+    "effect": 0.19999999999999996,
+    "n_models": 10,
+    "edit_dist": 0.3994169096209913,
+    "tfidf_dist": 0.7829175769208785
+  },
+  {
+    "task_id": "HumanEval/6",
+    "orig_pass_rate": 0.9,
+    "lv_pass_rate": 0.6,
+    "effect": 0.30000000000000004,
+    "n_models": 10,
+    "edit_dist": 0.4658573596358119,
+    "tfidf_dist": 0.21448539022603286
+  },
+  {
+    "task_id": "HumanEval/7",
+    "orig_pass_rate": 1.0,
+    "lv_pass_rate": 1.0,
+    "effect": 0.0,
+    "n_models": 10,
+    "edit_dist": 0.8657407407407407,
+    "tfidf_dist": 0.5635985861264111
+  },
+  {
+    "task_id": "HumanEval/8",
+    "orig_pass_rate": 0.8,
+    "lv_pass_rate": 1.0,
+    "effect": -0.19999999999999996,
+    "n_models": 10,
+    "edit_dist": 0.6104868913857677,
+    "tfidf_dist": 0.6307501255510697
+  },
+  {
+    "task_id": "HumanEval/9",
+    "orig_pass_rate": 1.0,
+    "lv_pass_rate": 0.8,
+    "effect": 0.19999999999999996,
+    "n_models": 10,
+    "edit_dist": 0.32446808510638303,
+    "tfidf_dist": 0.7401247818988452
+  },
+  {
+    "task_id": "HumanEval/10",
+    "orig_pass_rate": 0.2,
+    "lv_pass_rate": 0.1,
+    "effect": 0.1,
+    "n_models": 10,
+    "edit_dist": 0.6136363636363636,
+    "tfidf_dist": 0.9721539966377496
+  },
+  {
+    "task_id": "HumanEval/11",
+    "orig_pass_rate": 1.0,
+    "lv_pass_rate": 0.7,
+    "effect": 0.30000000000000004,
+    "n_models": 10,
+    "edit_dist": 0.39622641509433965,
+    "tfidf_dist": 0.6680759370444044
+  },
+  {
+    "task_id": "HumanEval/12",
+    "orig_pass_rate": 1.0,
+    "lv_pass_rate": 0.8,
+    "effect": 0.19999999999999996,
+    "n_models": 10,
+    "edit_dist": 0.7028985507246377,
+    "tfidf_dist": 0.6629426185893985
+  },
+  {
+    "task_id": "HumanEval/13",
+    "orig_pass_rate": 1.0,
+    "lv_pass_rate": 1.0,
+    "effect": 0.0,
+    "n_models": 10,
+    "edit_dist": 0.2592592592592593,
+    "tfidf_dist": 0.49703804087269365
+  },
+  {
+    "task_id": "HumanEval/14",
+    "orig_pass_rate": 1.0,
+    "lv_pass_rate": 0.8,
+    "effect": 0.19999999999999996,
+    "n_models": 10,
+    "edit_dist": 0.44569288389513106,
+    "tfidf_dist": 0.6537324940122742
+  },
+  {
+    "task_id": "HumanEval/15",
+    "orig_pass_rate": 0.4,
+    "lv_pass_rate": 0.3,
+    "effect": 0.10000000000000003,
+    "n_models": 10,
+    "edit_dist": 0.34925373134328364,
+    "tfidf_dist": 0.5887576138022544
+  },
+  {
+    "task_id": "HumanEval/16",
+    "orig_pass_rate": 1.0,
+    "lv_pass_rate": 0.7,
+    "effect": 0.30000000000000004,
+    "n_models": 10,
+    "edit_dist": 0.38541666666666663,
+    "tfidf_dist": 0.8150256179691212
+  },
+  {
+    "task_id": "HumanEval/17",
+    "orig_pass_rate": 0.9,
+    "lv_pass_rate": 0.9,
+    "effect": 0.0,
+    "n_models": 10,
+    "edit_dist": 0.5303197353914002,
+    "tfidf_dist": 0.24281048757817425
+  },
+  {
+    "task_id": "HumanEval/18",
+    "orig_pass_rate": 0.9,
+    "lv_pass_rate": 0.5,
+    "effect": 0.4,
+    "n_models": 10,
+    "edit_dist": 0.7404921700223714,
+    "tfidf_dist": 0.7467302284335691
+  },
+  {
+    "task_id": "HumanEval/19",
+    "orig_pass_rate": 0.3,
+    "lv_pass_rate": 0.2,
+    "effect": 0.09999999999999998,
+    "n_models": 10,
+    "edit_dist": 0.7936046511627907,
+    "tfidf_dist": 0.28236509156216527
+  },
+  {
+    "task_id": "HumanEval/20",
+    "orig_pass_rate": 0.9,
+    "lv_pass_rate": 0.8,
+    "effect": 0.09999999999999998,
+    "n_models": 10,
+    "edit_dist": 0.6329113924050633,
+    "tfidf_dist": 0.3451780680373383
+  },
+  {
+    "task_id": "HumanEval/21",
+    "orig_pass_rate": 1.0,
+    "lv_pass_rate": 1.0,
+    "effect": 0.0,
+    "n_models": 10,
+    "edit_dist": 0.5437881873727087,
+    "tfidf_dist": 0.40102898785625185
+  },
+  {
+    "task_id": "HumanEval/22",
+    "orig_pass_rate": 1.0,
+    "lv_pass_rate": 1.0,
+    "effect": 0.0,
+    "n_models": 10,
+    "edit_dist": 0.2788732394366197,
+    "tfidf_dist": 0.6039010617184859
+  },
+  {
+    "task_id": "HumanEval/23",
+    "orig_pass_rate": 1.0,
+    "lv_pass_rate": 1.0,
+    "effect": 0.0,
+    "n_models": 10,
+    "edit_dist": 0.33333333333333337,
+    "tfidf_dist": 0.848235272257118
+  },
+  {
+    "task_id": "HumanEval/24",
+    "orig_pass_rate": 0.8,
+    "lv_pass_rate": 0.7,
+    "effect": 0.10000000000000009,
+    "n_models": 10,
+    "edit_dist": 0.38909090909090904,
+    "tfidf_dist": 0.6309334778794137
+  },
+  {
+    "task_id": "HumanEval/25",
+    "orig_pass_rate": 1.0,
+    "lv_pass_rate": 0.8,
+    "effect": 0.19999999999999996,
+    "n_models": 10,
+    "edit_dist": 0.6710334788937409,
+    "tfidf_dist": 0.5294152655216944
+  },
+  {
+    "task_id": "HumanEval/26",
+    "orig_pass_rate": 0.6,
+    "lv_pass_rate": 0.3,
+    "effect": 0.3,
+    "n_models": 10,
+    "edit_dist": 0.296875,
+    "tfidf_dist": 0.6577912551156402
+  },
+  {
+    "task_id": "HumanEval/27",
+    "orig_pass_rate": 1.0,
+    "lv_pass_rate": 0.9,
+    "effect": 0.09999999999999998,
+    "n_models": 10,
+    "edit_dist": 0.35820895522388063,
+    "tfidf_dist": 0.6478206917233804
+  },
+  {
+    "task_id": "HumanEval/28",
+    "orig_pass_rate": 1.0,
+    "lv_pass_rate": 1.0,
+    "effect": 0.0,
+    "n_models": 10,
+    "edit_dist": 0.27419354838709675,
+    "tfidf_dist": 0.7307655948897949
+  },
+  {
+    "task_id": "HumanEval/29",
+    "orig_pass_rate": 1.0,
+    "lv_pass_rate": 1.0,
+    "effect": 0.0,
+    "n_models": 10,
+    "edit_dist": 0.8265060240963855,
+    "tfidf_dist": 0.5756497626275854
+  },
+  {
+    "task_id": "HumanEval/30",
+    "orig_pass_rate": 1.0,
+    "lv_pass_rate": 1.0,
+    "effect": 0.0,
+    "n_models": 10,
+    "edit_dist": 0.8683544303797468,
+    "tfidf_dist": 0.4733462142442081
+  },
+  {
+    "task_id": "HumanEval/31",
+    "orig_pass_rate": 1.0,
+    "lv_pass_rate": 1.0,
+    "effect": 0.0,
+    "n_models": 10,
+    "edit_dist": 0.44897959183673475,
+    "tfidf_dist": 0.8350641799021049
+  },
+  {
+    "task_id": "HumanEval/32",
+    "orig_pass_rate": 0.0,
+    "lv_pass_rate": 0.0,
+    "effect": 0.0,
+    "n_models": 10,
+    "edit_dist": 0.3504273504273504,
+    "tfidf_dist": 0.7057373825246314
+  },
+  {
+    "task_id": "HumanEval/33",
+    "orig_pass_rate": 0.6,
+    "lv_pass_rate": 0.0,
+    "effect": 0.6,
+    "n_models": 10,
+    "edit_dist": 0.7353689567430026,
+    "tfidf_dist": 0.7479434630480508
+  },
+  {
+    "task_id": "HumanEval/34",
+    "orig_pass_rate": 1.0,
+    "lv_pass_rate": 0.9,
+    "effect": 0.09999999999999998,
+    "n_models": 10,
+    "edit_dist": 0.2773109243697479,
+    "tfidf_dist": 0.5204674675226804
+  },
+  {
+    "task_id": "HumanEval/35",
+    "orig_pass_rate": 1.0,
+    "lv_pass_rate": 0.8,
+    "effect": 0.19999999999999996,
+    "n_models": 10,
+    "edit_dist": 0.24137931034482762,
+    "tfidf_dist": 0.7229977685837614
+  },
+  {
+    "task_id": "HumanEval/36",
+    "orig_pass_rate": 0.7,
+    "lv_pass_rate": 0.8,
+    "effect": -0.10000000000000009,
+    "n_models": 10,
+    "edit_dist": 0.506426735218509,
+    "tfidf_dist": 0.848606459626559
+  },
+  {
+    "task_id": "HumanEval/37",
+    "orig_pass_rate": 0.9,
+    "lv_pass_rate": 0.0,
+    "effect": 0.9,
+    "n_models": 10,
+    "edit_dist": 0.713365539452496,
+    "tfidf_dist": 0.8171333575156206
+  },
+  {
+    "task_id": "HumanEval/38",
+    "orig_pass_rate": 0.0,
+    "lv_pass_rate": 0.0,
+    "effect": 0.0,
+    "n_models": 10,
+    "edit_dist": 0.4418604651162791,
+    "tfidf_dist": 0.7196297845422484
+  },
+  {
+    "task_id": "HumanEval/39",
+    "orig_pass_rate": 0.8,
+    "lv_pass_rate": 0.6,
+    "effect": 0.20000000000000007,
+    "n_models": 10,
+    "edit_dist": 0.5802997858672376,
+    "tfidf_dist": 0.9011661317605563
+  },
+  {
+    "task_id": "HumanEval/40",
+    "orig_pass_rate": 1.0,
+    "lv_pass_rate": 0.9,
+    "effect": 0.09999999999999998,
+    "n_models": 10,
+    "edit_dist": 0.6159420289855073,
+    "tfidf_dist": 0.8760253755300009
+  },
+  {
+    "task_id": "HumanEval/41",
+    "orig_pass_rate": 0.6,
+    "lv_pass_rate": 0.6,
+    "effect": 0.0,
+    "n_models": 10,
+    "edit_dist": 0.7577854671280277,
+    "tfidf_dist": 0.8064537699351383
+  },
+  {
+    "task_id": "HumanEval/42",
+    "orig_pass_rate": 1.0,
+    "lv_pass_rate": 1.0,
+    "effect": 0.0,
+    "n_models": 10,
+    "edit_dist": 0.20113314447592068,
+    "tfidf_dist": 0.6427865484972584
+  },
+  {
+    "task_id": "HumanEval/43",
+    "orig_pass_rate": 0.9,
+    "lv_pass_rate": 1.0,
+    "effect": -0.09999999999999998,
+    "n_models": 10,
+    "edit_dist": 0.5946275946275946,
+    "tfidf_dist": 0.8168082660392681
+  },
+  {
+    "task_id": "HumanEval/44",
+    "orig_pass_rate": 0.8,
+    "lv_pass_rate": 0.7,
+    "effect": 0.10000000000000009,
+    "n_models": 10,
+    "edit_dist": 0.6317829457364341,
+    "tfidf_dist": 0.4410303394446644
+  },
+  {
+    "task_id": "HumanEval/45",
+    "orig_pass_rate": 1.0,
+    "lv_pass_rate": 1.0,
+    "effect": 0.0,
+    "n_models": 10,
+    "edit_dist": 0.3153153153153153,
+    "tfidf_dist": 0.5961420207603274
+  },
+  {
+    "task_id": "HumanEval/46",
+    "orig_pass_rate": 0.8,
+    "lv_pass_rate": 0.7,
+    "effect": 0.10000000000000009,
+    "n_models": 10,
+    "edit_dist": 0.7796817625458996,
+    "tfidf_dist": 0.894651679250273
+  },
+  {
+    "task_id": "HumanEval/47",
+    "orig_pass_rate": 1.0,
+    "lv_pass_rate": 0.8,
+    "effect": 0.19999999999999996,
+    "n_models": 10,
+    "edit_dist": 0.30434782608695654,
+    "tfidf_dist": 0.7266334452237186
+  },
+  {
+    "task_id": "HumanEval/48",
+    "orig_pass_rate": 0.9,
+    "lv_pass_rate": 0.9,
+    "effect": 0.0,
+    "n_models": 10,
+    "edit_dist": 0.5097087378640777,
+    "tfidf_dist": 0.8832564707718527
+  },
+  {
+    "task_id": "HumanEval/49",
+    "orig_pass_rate": 1.0,
+    "lv_pass_rate": 0.9,
+    "effect": 0.09999999999999998,
+    "n_models": 10,
+    "edit_dist": 0.8798076923076923,
+    "tfidf_dist": 0.780367536379087
+  },
+  {
+    "task_id": "HumanEval/50",
+    "orig_pass_rate": 0.0,
+    "lv_pass_rate": 0.0,
+    "effect": 0.0,
+    "n_models": 10,
+    "edit_dist": 0.5465116279069768,
+    "tfidf_dist": 0.8363504080137711
+  },
+  {
+    "task_id": "HumanEval/51",
+    "orig_pass_rate": 0.8,
+    "lv_pass_rate": 0.4,
+    "effect": 0.4,
+    "n_models": 10,
+    "edit_dist": 0.5988200589970502,
+    "tfidf_dist": 0.7851462291986938
+  },
+  {
+    "task_id": "HumanEval/52",
+    "orig_pass_rate": 1.0,
+    "lv_pass_rate": 1.0,
+    "effect": 0.0,
+    "n_models": 10,
+    "edit_dist": 0.23170731707317072,
+    "tfidf_dist": 0.66875295839795
+  },
+  {
+    "task_id": "HumanEval/53",
+    "orig_pass_rate": 1.0,
+    "lv_pass_rate": 1.0,
+    "effect": 0.0,
+    "n_models": 10,
+    "edit_dist": 0.3978494623655914,
+    "tfidf_dist": 0.8625504438816269
+  },
+  {
+    "task_id": "HumanEval/54",
+    "orig_pass_rate": 0.4,
+    "lv_pass_rate": 0.6,
+    "effect": -0.19999999999999996,
+    "n_models": 10,
+    "edit_dist": 0.2610966057441253,
+    "tfidf_dist": 0.21107939441949874
+  },
+  {
+    "task_id": "HumanEval/55",
+    "orig_pass_rate": 0.7,
+    "lv_pass_rate": 0.5,
+    "effect": 0.19999999999999996,
+    "n_models": 10,
+    "edit_dist": 0.35510204081632657,
+    "tfidf_dist": 0.8852902108737513
+  },
+  {
+    "task_id": "HumanEval/56",
+    "orig_pass_rate": 0.9,
+    "lv_pass_rate": 1.0,
+    "effect": -0.09999999999999998,
+    "n_models": 10,
+    "edit_dist": 0.9575971731448764,
+    "tfidf_dist": 0.818917540754677
+  },
+  {
+    "task_id": "HumanEval/57",
+    "orig_pass_rate": 0.7,
+    "lv_pass_rate": 0.5,
+    "effect": 0.19999999999999996,
+    "n_models": 10,
+    "edit_dist": 0.3015873015873016,
+    "tfidf_dist": 0.7958140774315454
+  },
+  {
+    "task_id": "HumanEval/58",
+    "orig_pass_rate": 1.0,
+    "lv_pass_rate": 1.0,
+    "effect": 0.0,
+    "n_models": 10,
+    "edit_dist": 0.927461139896373,
+    "tfidf_dist": 0.4817716170088445
+  },
+  {
+    "task_id": "HumanEval/59",
+    "orig_pass_rate": 0.7,
+    "lv_pass_rate": 0.5,
+    "effect": 0.19999999999999996,
+    "n_models": 10,
+    "edit_dist": 0.2645161290322581,
+    "tfidf_dist": 0.6574774216119459
+  },
+  {
+    "task_id": "HumanEval/60",
+    "orig_pass_rate": 1.0,
+    "lv_pass_rate": 1.0,
+    "effect": 0.0,
+    "n_models": 10,
+    "edit_dist": 0.8251599147121536,
+    "tfidf_dist": 0.9264845499319687
+  },
+  {
+    "task_id": "HumanEval/61",
+    "orig_pass_rate": 0.9,
+    "lv_pass_rate": 0.9,
+    "effect": 0.0,
+    "n_models": 10,
+    "edit_dist": 0.4784110535405872,
+    "tfidf_dist": 0.7210168911139054
+  },
+  {
+    "task_id": "HumanEval/62",
+    "orig_pass_rate": 0.8,
+    "lv_pass_rate": 0.7,
+    "effect": 0.10000000000000009,
+    "n_models": 10,
+    "edit_dist": 0.7623762376237624,
+    "tfidf_dist": 0.8247518204676354
+  },
+  {
+    "task_id": "HumanEval/63",
+    "orig_pass_rate": 0.8,
+    "lv_pass_rate": 0.8,
+    "effect": 0.0,
+    "n_models": 10,
+    "edit_dist": 0.901323706377858,
+    "tfidf_dist": 0.9227400438693137
+  },
+  {
+    "task_id": "HumanEval/64",
+    "orig_pass_rate": 0.5,
+    "lv_pass_rate": 0.8,
+    "effect": -0.30000000000000004,
+    "n_models": 10,
+    "edit_dist": 0.44680851063829785,
+    "tfidf_dist": 0.7875200780509612
+  },
+  {
+    "task_id": "HumanEval/65",
+    "orig_pass_rate": 0.4,
+    "lv_pass_rate": 0.6,
+    "effect": -0.19999999999999996,
+    "n_models": 10,
+    "edit_dist": 0.6634799235181644,
+    "tfidf_dist": 0.8461307456933471
+  },
+  {
+    "task_id": "HumanEval/66",
+    "orig_pass_rate": 1.0,
+    "lv_pass_rate": 1.0,
+    "effect": 0.0,
+    "n_models": 10,
+    "edit_dist": 0.39375928677563155,
+    "tfidf_dist": 0.7737731024738634
+  },
+  {
+    "task_id": "HumanEval/67",
+    "orig_pass_rate": 0.5,
+    "lv_pass_rate": 0.9,
+    "effect": -0.4,
+    "n_models": 10,
+    "edit_dist": 0.6147941381716678,
+    "tfidf_dist": 0.4113386032062154
+  },
+  {
+    "task_id": "HumanEval/68",
+    "orig_pass_rate": 0.8,
+    "lv_pass_rate": 0.7,
+    "effect": 0.10000000000000009,
+    "n_models": 10,
+    "edit_dist": 0.20683610867659952,
+    "tfidf_dist": 0.20630136285598832
+  },
+  {
+    "task_id": "HumanEval/69",
+    "orig_pass_rate": 0.6,
+    "lv_pass_rate": 0.7,
+    "effect": -0.09999999999999998,
+    "n_models": 10,
+    "edit_dist": 0.5691244239631337,
+    "tfidf_dist": 0.5628461895080751
+  },
+  {
+    "task_id": "HumanEval/70",
+    "orig_pass_rate": 0.9,
+    "lv_pass_rate": 0.8,
+    "effect": 0.09999999999999998,
+    "n_models": 10,
+    "edit_dist": 0.43654114365411434,
+    "tfidf_dist": 0.24353271764971485
+  },
+  {
+    "task_id": "HumanEval/71",
+    "orig_pass_rate": 0.8,
+    "lv_pass_rate": 0.9,
+    "effect": -0.09999999999999998,
+    "n_models": 10,
+    "edit_dist": 0.4876712328767123,
+    "tfidf_dist": 0.556531163813812
+  },
+  {
+    "task_id": "HumanEval/73",
+    "orig_pass_rate": 0.6,
+    "lv_pass_rate": 0.7,
+    "effect": -0.09999999999999998,
+    "n_models": 10,
+    "edit_dist": 0.7497020262216925,
+    "tfidf_dist": 0.6965025173916027
+  },
+  {
+    "task_id": "HumanEval/74",
+    "orig_pass_rate": 1.0,
+    "lv_pass_rate": 0.9,
+    "effect": 0.09999999999999998,
+    "n_models": 10,
+    "edit_dist": 0.47493163172288055,
+    "tfidf_dist": 0.19371401758710327
+  },
+  {
+    "task_id": "HumanEval/75",
+    "orig_pass_rate": 0.5,
+    "lv_pass_rate": 0.5,
+    "effect": 0.0,
+    "n_models": 10,
+    "edit_dist": 0.7435897435897436,
+    "tfidf_dist": 0.7545660746064633
+  },
+  {
+    "task_id": "HumanEval/76",
+    "orig_pass_rate": 0.5,
+    "lv_pass_rate": 0.6,
+    "effect": -0.09999999999999998,
+    "n_models": 10,
+    "edit_dist": 0.6811594202898551,
+    "tfidf_dist": 0.6919410496572362
+  },
+  {
+    "task_id": "HumanEval/77",
+    "orig_pass_rate": 0.6,
+    "lv_pass_rate": 0.7,
+    "effect": -0.09999999999999998,
+    "n_models": 10,
+    "edit_dist": 0.5727002967359051,
+    "tfidf_dist": 0.719614446542407
+  },
+  {
+    "task_id": "HumanEval/78",
+    "orig_pass_rate": 0.9,
+    "lv_pass_rate": 0.9,
+    "effect": 0.0,
+    "n_models": 10,
+    "edit_dist": 0.5320197044334976,
+    "tfidf_dist": 0.32728221191522944
+  },
+  {
+    "task_id": "HumanEval/79",
+    "orig_pass_rate": 1.0,
+    "lv_pass_rate": 1.0,
+    "effect": 0.0,
+    "n_models": 10,
+    "edit_dist": 0.7434402332361516,
+    "tfidf_dist": 0.21820086985810794
+  },
+  {
+    "task_id": "HumanEval/80",
+    "orig_pass_rate": 0.8,
+    "lv_pass_rate": 0.8,
+    "effect": 0.0,
+    "n_models": 10,
+    "edit_dist": 0.4803149606299213,
+    "tfidf_dist": 0.25382349786043124
+  },
+  {
+    "task_id": "HumanEval/81",
+    "orig_pass_rate": 0.7,
+    "lv_pass_rate": 0.6,
+    "effect": 0.09999999999999998,
+    "n_models": 10,
+    "edit_dist": 0.8947922146238821,
+    "tfidf_dist": 0.38742598596528466
+  },
+  {
+    "task_id": "HumanEval/82",
+    "orig_pass_rate": 1.0,
+    "lv_pass_rate": 0.9,
+    "effect": 0.09999999999999998,
+    "n_models": 10,
+    "edit_dist": 0.8353765323992994,
+    "tfidf_dist": 0.7671222219073667
+  },
+  {
+    "task_id": "HumanEval/83",
+    "orig_pass_rate": 0.3,
+    "lv_pass_rate": 0.3,
+    "effect": 0.0,
+    "n_models": 10,
+    "edit_dist": 0.2661290322580645,
+    "tfidf_dist": 0.46506086484463327
+  },
+  {
+    "task_id": "HumanEval/84",
+    "orig_pass_rate": 0.5,
+    "lv_pass_rate": 0.2,
+    "effect": 0.3,
+    "n_models": 10,
+    "edit_dist": 0.19103521878335117,
+    "tfidf_dist": 0.23261804450706203
+  },
+  {
+    "task_id": "HumanEval/85",
+    "orig_pass_rate": 1.0,
+    "lv_pass_rate": 0.1,
+    "effect": 0.9,
+    "n_models": 10,
+    "edit_dist": 0.29096989966555187,
+    "tfidf_dist": 0.7266574237983909
+  },
+  {
+    "task_id": "HumanEval/86",
+    "orig_pass_rate": 0.3,
+    "lv_pass_rate": 0.2,
+    "effect": 0.09999999999999998,
+    "n_models": 10,
+    "edit_dist": 0.7482926829268293,
+    "tfidf_dist": 0.47064849306636436
+  },
+  {
+    "task_id": "HumanEval/87",
+    "orig_pass_rate": 1.0,
+    "lv_pass_rate": 0.8,
+    "effect": 0.19999999999999996,
+    "n_models": 10,
+    "edit_dist": 0.504225352112676,
+    "tfidf_dist": 0.5154228883918246
+  },
+  {
+    "task_id": "HumanEval/88",
+    "orig_pass_rate": 0.9,
+    "lv_pass_rate": 0.7,
+    "effect": 0.20000000000000007,
+    "n_models": 10,
+    "edit_dist": 0.6782690498588899,
+    "tfidf_dist": 0.7453671877089854
+  },
+  {
+    "task_id": "HumanEval/89",
+    "orig_pass_rate": 0.8,
+    "lv_pass_rate": 0.5,
+    "effect": 0.30000000000000004,
+    "n_models": 10,
+    "edit_dist": 0.6476426799007444,
+    "tfidf_dist": 0.6893144364671675
+  },
+  {
+    "task_id": "HumanEval/90",
+    "orig_pass_rate": 0.6,
+    "lv_pass_rate": 0.5,
+    "effect": 0.09999999999999998,
+    "n_models": 10,
+    "edit_dist": 0.5961844197138315,
+    "tfidf_dist": 0.7680084168683563
+  },
+  {
+    "task_id": "HumanEval/91",
+    "orig_pass_rate": 0.4,
+    "lv_pass_rate": 0.3,
+    "effect": 0.10000000000000003,
+    "n_models": 10,
+    "edit_dist": 0.8975069252077562,
+    "tfidf_dist": 0.40053195491114246
+  },
+  {
+    "task_id": "HumanEval/92",
+    "orig_pass_rate": 1.0,
+    "lv_pass_rate": 0.2,
+    "effect": 0.8,
+    "n_models": 10,
+    "edit_dist": 0.5955983493810179,
+    "tfidf_dist": 0.7547470657673291
+  },
+  {
+    "task_id": "HumanEval/93",
+    "orig_pass_rate": 0.4,
+    "lv_pass_rate": 0.0,
+    "effect": 0.4,
+    "n_models": 10,
+    "edit_dist": 0.6598079561042525,
+    "tfidf_dist": 0.4594104332975133
+  },
+  {
+    "task_id": "HumanEval/94",
+    "orig_pass_rate": 0.9,
+    "lv_pass_rate": 1.0,
+    "effect": -0.09999999999999998,
+    "n_models": 10,
+    "edit_dist": 0.1624365482233503,
+    "tfidf_dist": 0.09685943658269403
+  },
+  {
+    "task_id": "HumanEval/95",
+    "orig_pass_rate": 0.6,
+    "lv_pass_rate": 0.3,
+    "effect": 0.3,
+    "n_models": 10,
+    "edit_dist": 0.37608867775138555,
+    "tfidf_dist": 0.3507152102169243
+  },
+  {
+    "task_id": "HumanEval/96",
+    "orig_pass_rate": 0.7,
+    "lv_pass_rate": 0.8,
+    "effect": -0.10000000000000009,
+    "n_models": 10,
+    "edit_dist": 0.5632823365785813,
+    "tfidf_dist": 0.387174280451861
+  },
+  {
+    "task_id": "HumanEval/97",
+    "orig_pass_rate": 0.9,
+    "lv_pass_rate": 0.8,
+    "effect": 0.09999999999999998,
+    "n_models": 10,
+    "edit_dist": 0.49689440993788825,
+    "tfidf_dist": 0.6293506142915741
+  },
+  {
+    "task_id": "HumanEval/98",
+    "orig_pass_rate": 0.9,
+    "lv_pass_rate": 0.8,
+    "effect": 0.09999999999999998,
+    "n_models": 10,
+    "edit_dist": 0.4364896073903002,
+    "tfidf_dist": 0.7029050141925339
+  },
+  {
+    "task_id": "HumanEval/99",
+    "orig_pass_rate": 0.6,
+    "lv_pass_rate": 0.6,
+    "effect": 0.0,
+    "n_models": 10,
+    "edit_dist": 0.7434507678410117,
+    "tfidf_dist": 0.6347992959203455
+  },
+  {
+    "task_id": "HumanEval/100",
+    "orig_pass_rate": 0.4,
+    "lv_pass_rate": 0.5,
+    "effect": -0.09999999999999998,
+    "n_models": 10,
+    "edit_dist": 0.8204833141542003,
+    "tfidf_dist": 0.8518268519100625
+  },
+  {
+    "task_id": "HumanEval/101",
+    "orig_pass_rate": 0.8,
+    "lv_pass_rate": 0.3,
+    "effect": 0.5,
+    "n_models": 10,
+    "edit_dist": 0.37222222222222223,
+    "tfidf_dist": 0.3537817467559158
+  },
+  {
+    "task_id": "HumanEval/102",
+    "orig_pass_rate": 0.8,
+    "lv_pass_rate": 0.3,
+    "effect": 0.5,
+    "n_models": 10,
+    "edit_dist": 0.7542533081285444,
+    "tfidf_dist": 0.7124782343913977
+  },
+  {
+    "task_id": "HumanEval/103",
+    "orig_pass_rate": 0.6,
+    "lv_pass_rate": 0.7,
+    "effect": -0.09999999999999998,
+    "n_models": 10,
+    "edit_dist": 0.30000000000000004,
+    "tfidf_dist": 0.5801438074235371
+  },
+  {
+    "task_id": "HumanEval/104",
+    "orig_pass_rate": 1.0,
+    "lv_pass_rate": 0.9,
+    "effect": 0.09999999999999998,
+    "n_models": 10,
+    "edit_dist": 0.6981757877280266,
+    "tfidf_dist": 0.5280610417148597
+  },
+  {
+    "task_id": "HumanEval/105",
+    "orig_pass_rate": 0.8,
+    "lv_pass_rate": 0.9,
+    "effect": -0.09999999999999998,
+    "n_models": 10,
+    "edit_dist": 0.19298245614035092,
+    "tfidf_dist": 0.05971974777575606
+  },
+  {
+    "task_id": "HumanEval/106",
+    "orig_pass_rate": 0.9,
+    "lv_pass_rate": 0.7,
+    "effect": 0.20000000000000007,
+    "n_models": 10,
+    "edit_dist": 0.7794486215538847,
+    "tfidf_dist": 0.6355185072287859
+  },
+  {
+    "task_id": "HumanEval/107",
+    "orig_pass_rate": 0.9,
+    "lv_pass_rate": 1.0,
+    "effect": -0.09999999999999998,
+    "n_models": 10,
+    "edit_dist": 0.2975532754538279,
+    "tfidf_dist": 0.18849414111383722
+  },
+  {
+    "task_id": "HumanEval/108",
+    "orig_pass_rate": 0.4,
+    "lv_pass_rate": 0.4,
+    "effect": 0.0,
+    "n_models": 10,
+    "edit_dist": 0.5833333333333333,
+    "tfidf_dist": 0.7192469204890746
+  },
+  {
+    "task_id": "HumanEval/109",
+    "orig_pass_rate": 0.8,
+    "lv_pass_rate": 0.8,
+    "effect": 0.0,
+    "n_models": 10,
+    "edit_dist": 0.6326881720430108,
+    "tfidf_dist": 0.43268439034941564
+  },
+  {
+    "task_id": "HumanEval/110",
+    "orig_pass_rate": 0.5,
+    "lv_pass_rate": 0.6,
+    "effect": -0.09999999999999998,
+    "n_models": 10,
+    "edit_dist": 0.6222596964586846,
+    "tfidf_dist": 0.5398713612419317
+  },
+  {
+    "task_id": "HumanEval/111",
+    "orig_pass_rate": 0.7,
+    "lv_pass_rate": 0.7,
+    "effect": 0.0,
+    "n_models": 10,
+    "edit_dist": 0.5302166476624858,
+    "tfidf_dist": 0.5970832029720265
+  },
+  {
+    "task_id": "HumanEval/112",
+    "orig_pass_rate": 0.9,
+    "lv_pass_rate": 0.8,
+    "effect": 0.09999999999999998,
+    "n_models": 10,
+    "edit_dist": 0.5923460898502495,
+    "tfidf_dist": 0.28213709129605746
+  },
+  {
+    "task_id": "HumanEval/113",
+    "orig_pass_rate": 0.5,
+    "lv_pass_rate": 0.7,
+    "effect": -0.19999999999999996,
+    "n_models": 10,
+    "edit_dist": 0.41681260945709286,
+    "tfidf_dist": 0.1224562564970808
+  },
+  {
+    "task_id": "HumanEval/114",
+    "orig_pass_rate": 0.8,
+    "lv_pass_rate": 0.6,
+    "effect": 0.20000000000000007,
+    "n_models": 10,
+    "edit_dist": 0.5778894472361809,
+    "tfidf_dist": 0.8151197875574978
+  },
+  {
+    "task_id": "HumanEval/115",
+    "orig_pass_rate": 0.3,
+    "lv_pass_rate": 0.4,
+    "effect": -0.10000000000000003,
+    "n_models": 10,
+    "edit_dist": 0.5867346938775511,
+    "tfidf_dist": 0.48170620276160736
+  },
+  {
+    "task_id": "HumanEval/116",
+    "orig_pass_rate": 0.9,
+    "lv_pass_rate": 0.8,
+    "effect": 0.09999999999999998,
+    "n_models": 10,
+    "edit_dist": 0.5832363213038416,
+    "tfidf_dist": 0.5404796512567596
+  },
+  {
+    "task_id": "HumanEval/117",
+    "orig_pass_rate": 0.8,
+    "lv_pass_rate": 0.8,
+    "effect": 0.0,
+    "n_models": 10,
+    "edit_dist": 0.49504195270785656,
+    "tfidf_dist": 0.0998577701555271
+  },
+  {
+    "task_id": "HumanEval/118",
+    "orig_pass_rate": 0.7,
+    "lv_pass_rate": 0.7,
+    "effect": 0.0,
+    "n_models": 10,
+    "edit_dist": 0.5226860254083485,
+    "tfidf_dist": 0.47084592804393366
+  },
+  {
+    "task_id": "HumanEval/119",
+    "orig_pass_rate": 0.4,
+    "lv_pass_rate": 0.5,
+    "effect": -0.09999999999999998,
+    "n_models": 10,
+    "edit_dist": 0.7405784399649431,
+    "tfidf_dist": 0.33170248230292787
+  },
+  {
+    "task_id": "HumanEval/120",
+    "orig_pass_rate": 0.4,
+    "lv_pass_rate": 0.7,
+    "effect": -0.29999999999999993,
+    "n_models": 10,
+    "edit_dist": 0.5491731940818103,
+    "tfidf_dist": 0.38068717825527554
+  },
+  {
+    "task_id": "HumanEval/121",
+    "orig_pass_rate": 0.9,
+    "lv_pass_rate": 0.9,
+    "effect": 0.0,
+    "n_models": 10,
+    "edit_dist": 0.25213675213675213,
+    "tfidf_dist": 0.5960367773932522
+  },
+  {
+    "task_id": "HumanEval/122",
+    "orig_pass_rate": 0.7,
+    "lv_pass_rate": 0.4,
+    "effect": 0.29999999999999993,
+    "n_models": 10,
+    "edit_dist": 0.4521739130434783,
+    "tfidf_dist": 0.529095750679332
+  },
+  {
+    "task_id": "HumanEval/123",
+    "orig_pass_rate": 0.8,
+    "lv_pass_rate": 0.8,
+    "effect": 0.0,
+    "n_models": 10,
+    "edit_dist": 0.5819567979669631,
+    "tfidf_dist": 0.27987610625076675
+  },
+  {
+    "task_id": "HumanEval/124",
+    "orig_pass_rate": 0.8,
+    "lv_pass_rate": 0.6,
+    "effect": 0.20000000000000007,
+    "n_models": 10,
+    "edit_dist": 0.7092568448500651,
+    "tfidf_dist": 0.6602425210639007
+  },
+  {
+    "task_id": "HumanEval/125",
+    "orig_pass_rate": 0.2,
+    "lv_pass_rate": 0.2,
+    "effect": 0.0,
+    "n_models": 10,
+    "edit_dist": 0.6123076923076923,
+    "tfidf_dist": 0.45627086696710817
+  },
+  {
+    "task_id": "HumanEval/126",
+    "orig_pass_rate": 0.3,
+    "lv_pass_rate": 0.5,
+    "effect": -0.2,
+    "n_models": 10,
+    "edit_dist": 0.42602495543672014,
+    "tfidf_dist": 0.6795232467380508
+  },
+  {
+    "task_id": "HumanEval/127",
+    "orig_pass_rate": 0.2,
+    "lv_pass_rate": 0.1,
+    "effect": 0.1,
+    "n_models": 10,
+    "edit_dist": 0.5441089402013026,
+    "tfidf_dist": 0.7274830585292733
+  },
+  {
+    "task_id": "HumanEval/128",
+    "orig_pass_rate": 0.6,
+    "lv_pass_rate": 0.3,
+    "effect": 0.3,
+    "n_models": 10,
+    "edit_dist": 0.5558659217877095,
+    "tfidf_dist": 0.46989395088108876
+  },
+  {
+    "task_id": "HumanEval/129",
+    "orig_pass_rate": 0.3,
+    "lv_pass_rate": 0.4,
+    "effect": -0.10000000000000003,
+    "n_models": 10,
+    "edit_dist": 0.4706755753526355,
+    "tfidf_dist": 0.3493231880249663
+  },
+  {
+    "task_id": "HumanEval/130",
+    "orig_pass_rate": 0.4,
+    "lv_pass_rate": 0.3,
+    "effect": 0.10000000000000003,
+    "n_models": 10,
+    "edit_dist": 0.6117740652346857,
+    "tfidf_dist": 0.740336184068171
+  },
+  {
+    "task_id": "HumanEval/131",
+    "orig_pass_rate": 0.5,
+    "lv_pass_rate": 0.7,
+    "effect": -0.19999999999999996,
+    "n_models": 10,
+    "edit_dist": 0.5732647814910026,
+    "tfidf_dist": 0.71244570326673
+  },
+  {
+    "task_id": "HumanEval/132",
+    "orig_pass_rate": 0.1,
+    "lv_pass_rate": 0.1,
+    "effect": 0.0,
+    "n_models": 10,
+    "edit_dist": 0.9370786516853933,
+    "tfidf_dist": 0.546028038628366
+  },
+  {
+    "task_id": "HumanEval/133",
+    "orig_pass_rate": 0.9,
+    "lv_pass_rate": 0.6,
+    "effect": 0.30000000000000004,
+    "n_models": 10,
+    "edit_dist": 0.2952612393681653,
+    "tfidf_dist": 0.3487185898416877
+  },
+  {
+    "task_id": "HumanEval/134",
+    "orig_pass_rate": 0.2,
+    "lv_pass_rate": 0.3,
+    "effect": -0.09999999999999998,
+    "n_models": 10,
+    "edit_dist": 0.6955555555555555,
+    "tfidf_dist": 0.7941478072952513
+  },
+  {
+    "task_id": "HumanEval/135",
+    "orig_pass_rate": 0.7,
+    "lv_pass_rate": 0.5,
+    "effect": 0.19999999999999996,
+    "n_models": 10,
+    "edit_dist": 0.5307086614173229,
+    "tfidf_dist": 0.20293696501431058
+  },
+  {
+    "task_id": "HumanEval/136",
+    "orig_pass_rate": 1.0,
+    "lv_pass_rate": 1.0,
+    "effect": 0.0,
+    "n_models": 10,
+    "edit_dist": 0.46478873239436624,
+    "tfidf_dist": 0.5727199231963198
+  },
+  {
+    "task_id": "HumanEval/137",
+    "orig_pass_rate": 0.3,
+    "lv_pass_rate": 0.4,
+    "effect": -0.10000000000000003,
+    "n_models": 10,
+    "edit_dist": 0.7067669172932332,
+    "tfidf_dist": 0.5746721662127212
+  },
+  {
+    "task_id": "HumanEval/138",
+    "orig_pass_rate": 0.6,
+    "lv_pass_rate": 0.5,
+    "effect": 0.09999999999999998,
+    "n_models": 10,
+    "edit_dist": 0.6590909090909092,
+    "tfidf_dist": 0.902790806075349
+  },
+  {
+    "task_id": "HumanEval/139",
+    "orig_pass_rate": 0.8,
+    "lv_pass_rate": 0.8,
+    "effect": 0.0,
+    "n_models": 10,
+    "edit_dist": 0.6090468497576736,
+    "tfidf_dist": 0.5112848081141953
+  },
+  {
+    "task_id": "HumanEval/140",
+    "orig_pass_rate": 0.3,
+    "lv_pass_rate": 0.4,
+    "effect": -0.10000000000000003,
+    "n_models": 10,
+    "edit_dist": 0.8692628650904033,
+    "tfidf_dist": 0.6189623190953566
+  },
+  {
+    "task_id": "HumanEval/141",
+    "orig_pass_rate": 0.4,
+    "lv_pass_rate": 0.5,
+    "effect": -0.09999999999999998,
+    "n_models": 10,
+    "edit_dist": 0.6297297297297297,
+    "tfidf_dist": 0.2750064291091141
+  },
+  {
+    "task_id": "HumanEval/142",
+    "orig_pass_rate": 0.6,
+    "lv_pass_rate": 0.3,
+    "effect": 0.3,
+    "n_models": 10,
+    "edit_dist": 0.6368375325803649,
+    "tfidf_dist": 0.5011833979729907
+  },
+  {
+    "task_id": "HumanEval/143",
+    "orig_pass_rate": 0.4,
+    "lv_pass_rate": 0.3,
+    "effect": 0.10000000000000003,
+    "n_models": 10,
+    "edit_dist": 0.435626102292769,
+    "tfidf_dist": 0.3497381643114579
+  },
+  {
+    "task_id": "HumanEval/144",
+    "orig_pass_rate": 0.8,
+    "lv_pass_rate": 0.9,
+    "effect": -0.09999999999999998,
+    "n_models": 10,
+    "edit_dist": 0.8681732580037664,
+    "tfidf_dist": 0.3372304126026554
+  },
+  {
+    "task_id": "HumanEval/145",
+    "orig_pass_rate": 0.0,
+    "lv_pass_rate": 0.0,
+    "effect": 0.0,
+    "n_models": 10,
+    "edit_dist": 0.7513661202185793,
+    "tfidf_dist": 0.5608076565445612
+  },
+  {
+    "task_id": "HumanEval/146",
+    "orig_pass_rate": 0.8,
+    "lv_pass_rate": 0.7,
+    "effect": 0.10000000000000009,
+    "n_models": 10,
+    "edit_dist": 0.5555555555555556,
+    "tfidf_dist": 0.4915244227713754
+  },
+  {
+    "task_id": "HumanEval/147",
+    "orig_pass_rate": 0.8,
+    "lv_pass_rate": 0.8,
+    "effect": 0.0,
+    "n_models": 10,
+    "edit_dist": 0.5838020247469067,
+    "tfidf_dist": 0.2636475902480847
+  },
+  {
+    "task_id": "HumanEval/148",
+    "orig_pass_rate": 0.7,
+    "lv_pass_rate": 0.8,
+    "effect": -0.10000000000000009,
+    "n_models": 10,
+    "edit_dist": 0.6625514403292181,
+    "tfidf_dist": 0.359535954561939
+  },
+  {
+    "task_id": "HumanEval/149",
+    "orig_pass_rate": 0.9,
+    "lv_pass_rate": 1.0,
+    "effect": -0.09999999999999998,
+    "n_models": 10,
+    "edit_dist": 0.7195467422096318,
+    "tfidf_dist": 0.31503980493350836
+  },
+  {
+    "task_id": "HumanEval/150",
+    "orig_pass_rate": 0.9,
+    "lv_pass_rate": 0.8,
+    "effect": 0.09999999999999998,
+    "n_models": 10,
+    "edit_dist": 0.6,
+    "tfidf_dist": 0.7766139035779551
+  },
+  {
+    "task_id": "HumanEval/151",
+    "orig_pass_rate": 0.8,
+    "lv_pass_rate": 0.8,
+    "effect": 0.0,
+    "n_models": 10,
+    "edit_dist": 0.4844804318488529,
+    "tfidf_dist": 0.8512092643063924
+  },
+  {
+    "task_id": "HumanEval/152",
+    "orig_pass_rate": 1.0,
+    "lv_pass_rate": 1.0,
+    "effect": 0.0,
+    "n_models": 10,
+    "edit_dist": 0.8407079646017699,
+    "tfidf_dist": 0.4112054788920786
+  },
+  {
+    "task_id": "HumanEval/153",
+    "orig_pass_rate": 0.7,
+    "lv_pass_rate": 0.7,
+    "effect": 0.0,
+    "n_models": 10,
+    "edit_dist": 0.6448115642746515,
+    "tfidf_dist": 0.555397245143007
+  },
+  {
+    "task_id": "HumanEval/154",
+    "orig_pass_rate": 0.9,
+    "lv_pass_rate": 0.7,
+    "effect": 0.20000000000000007,
+    "n_models": 10,
+    "edit_dist": 0.3865652724968315,
+    "tfidf_dist": 0.5463519370798346
+  },
+  {
+    "task_id": "HumanEval/155",
+    "orig_pass_rate": 0.9,
+    "lv_pass_rate": 0.8,
+    "effect": 0.09999999999999998,
+    "n_models": 10,
+    "edit_dist": 0.41866666666666663,
+    "tfidf_dist": 0.811390022317211
+  },
+  {
+    "task_id": "HumanEval/156",
+    "orig_pass_rate": 0.9,
+    "lv_pass_rate": 0.7,
+    "effect": 0.20000000000000007,
+    "n_models": 10,
+    "edit_dist": 0.4856115107913669,
+    "tfidf_dist": 0.40250047952490076
+  },
+  {
+    "task_id": "HumanEval/157",
+    "orig_pass_rate": 0.9,
+    "lv_pass_rate": 0.8,
+    "effect": 0.09999999999999998,
+    "n_models": 10,
+    "edit_dist": 0.3302611367127496,
+    "tfidf_dist": 0.30495170539529914
+  },
+  {
+    "task_id": "HumanEval/158",
+    "orig_pass_rate": 0.8,
+    "lv_pass_rate": 0.7,
+    "effect": 0.10000000000000009,
+    "n_models": 10,
+    "edit_dist": 0.6648168701442841,
+    "tfidf_dist": 0.4799008274028914
+  },
+  {
+    "task_id": "HumanEval/159",
+    "orig_pass_rate": 0.6,
+    "lv_pass_rate": 0.5,
+    "effect": 0.09999999999999998,
+    "n_models": 10,
+    "edit_dist": 0.64114552893045,
+    "tfidf_dist": 0.6876905848274023
+  },
+  {
+    "task_id": "HumanEval/160",
+    "orig_pass_rate": 0.6,
+    "lv_pass_rate": 0.3,
+    "effect": 0.3,
+    "n_models": 10,
+    "edit_dist": 0.5431606905710491,
+    "tfidf_dist": 0.5441623766899795
+  },
+  {
+    "task_id": "HumanEval/161",
+    "orig_pass_rate": 0.7,
+    "lv_pass_rate": 1.0,
+    "effect": -0.30000000000000004,
+    "n_models": 10,
+    "edit_dist": 0.6442577030812324,
+    "tfidf_dist": 0.4734010982026112
+  },
+  {
+    "task_id": "HumanEval/162",
+    "orig_pass_rate": 1.0,
+    "lv_pass_rate": 1.0,
+    "effect": 0.0,
+    "n_models": 10,
+    "edit_dist": 0.2654155495978552,
+    "tfidf_dist": 0.3423096890598366
+  },
+  {
+    "task_id": "HumanEval/163",
+    "orig_pass_rate": 0.2,
+    "lv_pass_rate": 0.0,
+    "effect": 0.2,
+    "n_models": 10,
+    "edit_dist": 0.39168490153172864,
+    "tfidf_dist": 0.7170382983908548
+  }
+]

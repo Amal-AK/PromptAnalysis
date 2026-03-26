@@ -1,0 +1,162 @@
+{
+  "Qwen2.5-Coder-32B": {
+    "LCB": {
+      "f2p": 17,
+      "p2f": 31,
+      "net": -14,
+      "ratio": 0.55,
+      "n": 1000
+    },
+    "HumanEval": {
+      "f2p": 4,
+      "p2f": 24,
+      "net": -20,
+      "ratio": 0.17,
+      "n": 160
+    }
+  },
+  "CodeLlama-34B": {
+    "LCB": {
+      "f2p": 10,
+      "p2f": 30,
+      "net": -20,
+      "ratio": 0.33,
+      "n": 1000
+    },
+    "HumanEval": {
+      "f2p": 6,
+      "p2f": 21,
+      "net": -15,
+      "ratio": 0.29,
+      "n": 160
+    }
+  },
+  "DeepSeek-33B": {
+    "LCB": {
+      "f2p": 20,
+      "p2f": 29,
+      "net": -9,
+      "ratio": 0.69,
+      "n": 1000
+    },
+    "HumanEval": {
+      "f2p": 8,
+      "p2f": 25,
+      "net": -17,
+      "ratio": 0.32,
+      "n": 160
+    }
+  },
+  "StarCoder2-15B": {
+    "LCB": {
+      "f2p": 24,
+      "p2f": 12,
+      "net": 12,
+      "ratio": 2.0,
+      "n": 1000
+    },
+    "HumanEval": {
+      "f2p": 3,
+      "p2f": 27,
+      "net": -24,
+      "ratio": 0.11,
+      "n": 160
+    }
+  },
+  "Codestral-22B": {
+    "LCB": {
+      "f2p": 28,
+      "p2f": 33,
+      "net": -5,
+      "ratio": 0.85,
+      "n": 1000
+    },
+    "HumanEval": {
+      "f2p": 4,
+      "p2f": 27,
+      "net": -23,
+      "ratio": 0.15,
+      "n": 160
+    }
+  },
+  "Qwen2.5-Coder-7B": {
+    "LCB": {
+      "f2p": 27,
+      "p2f": 29,
+      "net": -2,
+      "ratio": 0.93,
+      "n": 1000
+    },
+    "HumanEval": {
+      "f2p": 4,
+      "p2f": 28,
+      "net": -24,
+      "ratio": 0.14,
+      "n": 160
+    }
+  },
+  "CodeLlama-7B": {
+    "LCB": {
+      "f2p": 17,
+      "p2f": 14,
+      "net": 3,
+      "ratio": 1.21,
+      "n": 1000
+    },
+    "HumanEval": {
+      "f2p": 7,
+      "p2f": 20,
+      "net": -13,
+      "ratio": 0.35,
+      "n": 160
+    }
+  },
+  "DeepSeek-6.7B": {
+    "LCB": {
+      "f2p": 32,
+      "p2f": 35,
+      "net": -3,
+      "ratio": 0.91,
+      "n": 1000
+    },
+    "HumanEval": {
+      "f2p": 7,
+      "p2f": 32,
+      "net": -25,
+      "ratio": 0.22,
+      "n": 160
+    }
+  },
+  "GPT-5-mini": {
+    "LCB": {
+      "f2p": 65,
+      "p2f": 105,
+      "net": -40,
+      "ratio": 0.62,
+      "n": 1000
+    },
+    "HumanEval": {
+      "f2p": 1,
+      "p2f": 17,
+      "net": -16,
+      "ratio": 0.06,
+      "n": 160
+    }
+  },
+  "Claude-Sonnet-4": {
+    "LCB": {
+      "f2p": 54,
+      "p2f": 69,
+      "net": -15,
+      "ratio": 0.78,
+      "n": 1000
+    },
+    "HumanEval": {
+      "f2p": 3,
+      "p2f": 19,
+      "net": -16,
+      "ratio": 0.16,
+      "n": 160
+    }
+  }
+}

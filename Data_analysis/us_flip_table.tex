@@ -1,0 +1,25 @@
+\begin{table*}[ht]
+\centering
+\caption{Per-example flip analysis under US mutations on LCB and HumanEval. Fail$\to$Pass counts examples failing on the original prompt but passing on the mutated prompt; Pass$\to$Fail counts the reverse.}
+\begin{tabular}{lrrrrrrrr}
+\toprule
+ & \multicolumn{4}{c}{\textbf{LCB}} & \multicolumn{4}{c}{\textbf{HumanEval}} \\
+\cmidrule(lr){2-5} \cmidrule(lr){6-9}
+\textbf{Model} & \textbf{F$\to$P} & \textbf{P$\to$F} & \textbf{Net} & \textbf{Ratio} & \textbf{F$\to$P} & \textbf{P$\to$F} & \textbf{Net} & \textbf{Ratio} \\
+\midrule
+Qwen2.5-Coder-32B    & 17 & 31 & $-14$                & 0.55 &  4 & 24 & $-20$                & 0.17 \\
+CodeLlama-34B        & 10 & 30 & $-20$                & 0.33 &  6 & 21 & $-15$                & 0.29 \\
+DeepSeek-33B         & 20 & 29 & $-9$                 & 0.69 &  8 & 25 & $-17$                & 0.32 \\
+StarCoder2-15B       & 24 & 12 & $+12$                & 2.00 &  3 & 27 & $-24$                & 0.11 \\
+Codestral-22B        & 28 & 33 & $-5$                 & 0.85 &  4 & 27 & $-23$                & 0.15 \\
+Qwen2.5-Coder-7B     & 27 & 29 & $-2$                 & 0.93 &  4 & 28 & $-24$                & 0.14 \\
+CodeLlama-7B         & 17 & 14 & $+3$                 & 1.21 &  7 & 20 & $-13$                & 0.35 \\
+DeepSeek-6.7B        & 32 & 35 & $-3$                 & 0.91 &  7 & 32 & $-25$                & 0.22 \\
+GPT-5-mini          & 65 & 105 & $-40$                & 0.62 &  1 & 17 & $-16$                & 0.06 \\
+Claude-Sonnet-4      & 54 & 69 & $-15$                & 0.78 &  3 & 19 & $-16$                & 0.16 \\
+\midrule
+\textit{Average}   & \textit{29.4} & \textit{38.7} & & \textit{0.89} & \textit{4.7} & \textit{24.0} & & \textit{0.20} \\
+\bottomrule
+\end{tabular}
+\label{tab:us_flip_lcb_humaneval}
+\end{table*}

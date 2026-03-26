@@ -1,0 +1,93 @@
+\documentclass{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{booktabs}
+\usepackage{colortbl}
+\usepackage{xcolor}
+\usepackage{array}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+
+\begin{document}
+
+\small
+
+% ─────────────────────────────────────────────────────────
+% TABLE — Root-cause taxonomy of US Fail→Pass flips on LCB
+% ─────────────────────────────────────────────────────────
+\begin{table*}[ht]
+\centering
+\caption{Root-cause taxonomy of underspecification (US) mutations that induced a Fail$\to$Pass flip on Claude-Sonnet-4 / LiveCodeBench (54 instances). Each row describes the mechanism by which removing a constraint steered the model toward a correct solution.}
+\label{tab:us_root_causes}
+\begin{tabular}{p{3.2cm}p{0.7cm}p{0.7cm}p{3.2cm}p{6.8cm}}
+\toprule
+\textbf{Root Cause} & \textbf{N} & \textbf{\%} & \textbf{Constraint Types} & \textbf{Mechanism \& Example} \\
+\midrule
+
+\rowcolor[RGB]{220,235,255}
+I/O format primed by constraint text &
+21 & 39\% &
+value\_range (7), size\_bound (5), input\_format (4), uniqueness (3), other (2) &
+Seeing a constraint line (e.g.\ \texttt{1 $\leq$ nums[i] $\leq$ 10\^{}5}) primed the model to use LeetCode-style parsing (\texttt{input().split()}) rather than the bracket-formatted competitive-programming stdin. Removing the line eliminated the priming cue; the algorithm itself was never wrong. \\
+\addlinespace[3pt]
+
+\rowcolor[RGB]{220,255,220}
+Constraint anchored a wrong algorithm &
+19 & 35\% &
+value\_range (11), size\_bound (5), input\_format (2), other (1) &
+A numeric or categorical bound triggered a memorised shortcut that did not fit the problem: e.g.\ \texttt{C\textsubscript{i} $\leq$ 10\^{}9} activated a star-graph diameter formula instead of a two-BFS approach; \textit{M is prime} invoked modular-inverse arithmetic instead of a general DP. Without the cue, the model fell back to the correct general algorithm. \\
+\addlinespace[3pt]
+
+\rowcolor[RGB]{255,245,200}
+Bound pushed model into a buggy optimisation &
+9 & 17\% &
+value\_range (3), size\_bound (2), input\_format (2), other (2) &
+The constraint scoped the model toward an ``optimised'' solution that contained a structural bug (e.g.\ wrong DP dimension order, premature greedy pruning). Freed from the bound, the model chose a simpler, fully general implementation (plain forward DP, full enumeration) that was harder to get wrong---even though the unconstrained problem was technically broader. \\
+\addlinespace[3pt]
+
+\rowcolor[RGB]{240,230,240}
+No identifiable causal link &
+4 & 7\% &
+size\_bound (2), input\_format (1), other (1) &
+The deleted text was incidental (a minor size cap or formatting note). No direct linguistic trigger is apparent; the improvement is best attributed to re-sampling variance. \\
+\addlinespace[3pt]
+
+\rowcolor[RGB]{255,225,210}
+Constraint triggered overfit template &
+1 & 2\% &
+value\_range (1) &
+Domain vocabulary in the constraint surface-matched a memorised but incorrect solution template. Removing it allowed the model to reason from the problem structure rather than retrieve a mismatched pattern. \\
+
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\medskip
+
+% ─────────────────────────────────────────────────────────
+% TABLE 2 — Constraint type × root cause cross-tabulation
+% ─────────────────────────────────────────────────────────
+\begin{table}[ht]
+\centering
+\caption{Cross-tabulation of constraint type removed (rows) versus root cause (columns) for the 54 Fail$\to$Pass US flips on LiveCodeBench (Claude-Sonnet-4). Numbers are instance counts.}
+\label{tab:us_crosstab}
+\begin{tabular}{lrrrrrr}
+\toprule
+\textbf{Constraint Type} & \textbf{Wrong} & \textbf{Wrong} & \textbf{Simpler} & \textbf{Stochastic} & \textbf{Overfit} & \textbf{Total} \\
+                         & \textbf{Parsing} & \textbf{Algorithm} & \textbf{Approach} & & & \\
+\midrule
+\rowcolor[RGB]{245,245,245}
+value\_range             &  7 & 11 &  3 & 0 & 1 & 22 \\
+size\_bound              &  5 &  5 &  2 & 2 & 0 & 14 \\
+\rowcolor[RGB]{245,245,245}
+input\_format            &  4 &  2 &  2 & 1 & 0 &  9 \\
+other                    &  2 &  1 &  2 & 1 & 0 &  6 \\
+\rowcolor[RGB]{245,245,245}
+uniqueness               &  3 &  0 &  0 & 0 & 0 &  3 \\
+\midrule
+\textbf{Total}           & 21 & 19 &  9 & 4 & 1 & 54 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\end{document}

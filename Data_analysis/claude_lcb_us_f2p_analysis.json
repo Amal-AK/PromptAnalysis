@@ -1,0 +1,434 @@
+[
+  {
+    "task_id": "LiveCodeBench/3495",
+    "constraint_removed": "All queries[i] are unique.",
+    "constraint_type": "uniqueness",
+    "orig_failure": "WrongAnswer (got empty output due to stdin parsing failure — orig code tried regex-based parsing of assignment-style input, read stdin twice so second read got empty)",
+    "code_change": "Replaced broken regex/re.search parsing with ast.literal_eval for clean list parsing",
+    "root_cause": "constraint_caused_wrong_parsing"
+  },
+  {
+    "task_id": "LiveCodeBench/3141",
+    "constraint_removed": "1 <= nums[i] <= 10^5",
+    "constraint_type": "value_range",
+    "orig_failure": "WrongAnswer (ValueError crash: tried to parse bracket-formatted input as space-separated integers)",
+    "code_change": "Switched from input().split() to ast.literal_eval-style parsing that handles '[1,2,3]' format; also restructured algorithm to handle negative values",
+    "root_cause": "constraint_caused_wrong_parsing"
+  },
+  {
+    "task_id": "LiveCodeBench/abc361_e",
+    "constraint_removed": "1 <= C_i <= 10^9 (edge weight bound)",
+    "constraint_type": "value_range",
+    "orig_failure": "WrongAnswer: expected '11', got '14' — used wrong formula (2*total - max_weight) which only works for star graphs",
+    "code_change": "Switched from incorrect greedy (subtract max edge weight) to correct two-BFS diameter algorithm",
+    "root_cause": "constraint_anchored_wrong_assumption"
+  },
+  {
+    "task_id": "LiveCodeBench/3439",
+    "constraint_removed": "The input is generated such that edges1 and edges2 represent valid trees.",
+    "constraint_type": "input_format",
+    "orig_failure": "WrongAnswer (ValueError crash during edge string parsing — split(',') failed on bracketed pair input format)",
+    "code_change": "Replaced fragile string split parser with character-by-character bracket parser; also improved radius computation",
+    "root_cause": "constraint_caused_wrong_parsing"
+  },
+  {
+    "task_id": "LiveCodeBench/3034",
+    "constraint_removed": "1 <= start_i <= end_i <= 100",
+    "constraint_type": "value_range",
+    "orig_failure": "WrongAnswer (ValueError crash: split by '],[' didn't correctly strip brackets, causing int conversion failure)",
+    "code_change": "Replaced manual bracket-stripping parser with eval() for direct list parsing",
+    "root_cause": "constraint_caused_wrong_parsing"
+  },
+  {
+    "task_id": "LiveCodeBench/abc389_e",
+    "constraint_removed": "1 <= N <= 2 * 10^5",
+    "constraint_type": "size_bound",
+    "orig_failure": "WrongAnswer: expected '53', got '37' — greedy allocation of binary-search per product was incorrect (doesn't account for optimal split across products)",
+    "code_change": "Switched to marginal-cost greedy (priority on cheapest next unit) which correctly distributes units across products",
+    "root_cause": "constraint_anchored_wrong_assumption"
+  },
+  {
+    "task_id": "LiveCodeBench/abc366_b",
+    "constraint_removed": "Each T_i does not end with *. (output constraint)",
+    "constraint_type": "other",
+    "orig_failure": "WrongAnswer: got mirrored output — original code iterated strings in forward column order (top-to-bottom), ignoring the (N-i+1) column mapping",
+    "code_change": "Corrected the row mapping from forward (i) to reverse (N-1-i) so rightmost input string maps to leftmost column",
+    "root_cause": "constraint_triggered_overfit"
+  },
+  {
+    "task_id": "LiveCodeBench/2876",
+    "constraint_removed": "<= 50 from '1 <= n == hours.length <= 50'",
+    "constraint_type": "size_bound",
+    "orig_failure": "WrongAnswer (ValueError crash: tried to parse bracket-format array input with space splitting)",
+    "code_change": "Switched from input().split() to bracket-stripping parser that handles '[0,1,2,3,4]' format",
+    "root_cause": "constraint_caused_wrong_parsing"
+  },
+  {
+    "task_id": "LiveCodeBench/abc311_d",
+    "constraint_removed": "3 <= N,M <= 200",
+    "constraint_type": "size_bound",
+    "orig_failure": "WrongAnswer: expected '12', got '4' — original BFS only tracked final rest positions, not all ice squares passed through during sliding",
+    "code_change": "Added path tracking during slides so all intermediate ice squares are added to the touched set",
+    "root_cause": "simpler_problem_better_solved"
+  },
+  {
+    "task_id": "LiveCodeBench/3456",
+    "constraint_removed": "0 <= k <= min(nums.length, 25)",
+    "constraint_type": "value_range",
+    "orig_failure": "WrongAnswer (ValueError crash: tried to parse bracket-format input as space-separated integers)",
+    "code_change": "Switched from input().split() to bracket-stripping parser for '[1,2,3]' format",
+    "root_cause": "constraint_caused_wrong_parsing"
+  },
+  {
+    "task_id": "LiveCodeBench/abc396_c",
+    "constraint_removed": "1 <= N,M <= 2*10^5",
+    "constraint_type": "size_bound",
+    "orig_failure": "WrongAnswer: expected '0', got '103' — original nested-loop greedy iterated (w white balls, adding black balls one by one) but failed to stop adding white balls when their sum would be negative",
+    "code_change": "Added guard 'if w > N: continue' and only added white balls with positive marginal contribution, preventing over-counting",
+    "root_cause": "constraint_anchored_wrong_assumption"
+  },
+  {
+    "task_id": "LiveCodeBench/arc181_d",
+    "constraint_removed": "2 <= N <= 2*10^5",
+    "constraint_type": "size_bound",
+    "orig_failure": "WrongAnswer: expected '3\\n1', got '3\\n0' — orig code applied each A[i] operation independently rather than accumulating from previous A[i-1]+1 to A[i]",
+    "code_change": "Removed cumulative operation logic (orig applied operations 2..A[0], then A[i-1]+1..A[i]); US simply applies operation k=A[i] directly each time",
+    "root_cause": "stochastic"
+  },
+  {
+    "task_id": "LiveCodeBench/2977",
+    "constraint_removed": "\"in order\" from problem description ('concatenating the first character of each string in words in order' -> 'in words')",
+    "constraint_type": "other",
+    "orig_failure": "WrongAnswer: expected 'true', got 'false' — original parsed words as space-split tokens and missed comma-separated quoted format",
+    "code_change": "Switched from words_line.split() to eval() which correctly parses Python list-of-strings format",
+    "root_cause": "constraint_caused_wrong_parsing"
+  },
+  {
+    "task_id": "LiveCodeBench/abc399_c",
+    "constraint_removed": "The given graph is simple.",
+    "constraint_type": "input_format",
+    "orig_failure": "WrongAnswer (IndentationError: malformed code with blank 'for' body after attempted double-read of stdin)",
+    "code_change": "Completely rewrote with clean Union-Find that counts components, computing answer as M - (N - components)",
+    "root_cause": "constraint_caused_wrong_parsing"
+  },
+  {
+    "task_id": "LiveCodeBench/3426",
+    "constraint_removed": "s represents a valid sequence of entries and exits.",
+    "constraint_type": "input_format",
+    "orig_failure": "WrongAnswer: expected '7', got '6' — original code used 'else' for 'L' which incorrectly decremented on any non-'E' character (including potential edge cases)",
+    "code_change": "Changed 'else: current_people -= 1' to 'elif event == \"L\": current_people -= 1' making the decrement conditional",
+    "root_cause": "constraint_anchored_wrong_assumption"
+  },
+  {
+    "task_id": "LiveCodeBench/abc323_e",
+    "constraint_removed": "0 <= X <= 10^4",
+    "constraint_type": "value_range",
+    "orig_failure": "Timeout — original code used complex event-driven simulation with poorly bounded loops and a dict-of-lists probability tracking that was inefficient",
+    "code_change": "Switched to clean forward-DP over integer time steps: prob_start[t][i] propagated to end_time = t + T[i]",
+    "root_cause": "simpler_problem_better_solved"
+  },
+  {
+    "task_id": "LiveCodeBench/3291",
+    "constraint_removed": "1 <= nums[i] <= 2^8",
+    "constraint_type": "value_range",
+    "orig_failure": "WrongAnswer (ValueError crash: tried to parse bracket-format input with space splitting)",
+    "code_change": "Switched from input().split() to bracket-stripping parser for '[8,4,2,30,15]' format; also fixed algorithm to group by bit-count correctly",
+    "root_cause": "constraint_caused_wrong_parsing"
+  },
+  {
+    "task_id": "LiveCodeBench/3541",
+    "constraint_removed": "message[i] and bannedWords[i] consist only of lowercase English letters.",
+    "constraint_type": "input_format",
+    "orig_failure": "WrongAnswer: expected 'true', got 'false' — parsed words as space-split tokens, losing quoted string boundaries",
+    "code_change": "Switched from words_line.split() to bracket-stripping/comma-split parser that handles quoted string array format",
+    "root_cause": "constraint_caused_wrong_parsing"
+  },
+  {
+    "task_id": "LiveCodeBench/abc388_g",
+    "constraint_removed": "1 <= L_i < R_i <= N (query bound)",
+    "constraint_type": "value_range",
+    "orig_failure": "WrongAnswer: expected '2\\n3\\n1\\n0\\n5', got '1\\n3\\n1\\n0\\n5' — greedy scanned smallest-to-largest for partners, but optimal pairing requires greedy from largest down",
+    "code_change": "Changed iteration order from smallest-to-largest to largest-to-smallest for bottom mochi, finding the best top mochi",
+    "root_cause": "constraint_anchored_wrong_assumption"
+  },
+  {
+    "task_id": "LiveCodeBench/abc351_d",
+    "constraint_removed": "There is at least one cell without a magnet.",
+    "constraint_type": "other",
+    "orig_failure": "WrongAnswer: expected '9', got '4' — original BFS only tracked cells where player could rest (not adjacent to magnets); missed ice cells passed through during slides",
+    "code_change": "Rewrote BFS to explore from any empty cell, tracking path cells during movement (not just rest positions)",
+    "root_cause": "simpler_problem_better_solved"
+  },
+  {
+    "task_id": "LiveCodeBench/3659",
+    "constraint_removed": "\"Since the answer can be very large, return the result modulo 10^9 + 7.\"",
+    "constraint_type": "other",
+    "orig_failure": "WrongAnswer (NameError: 'grid' undefined because exec(input_data) tried to execute input as Python assignment but input wasn't formatted that way)",
+    "code_change": "Switched to eval(lines[0]) for grid parsing and recursive DFS with memoization instead of exec-based approach",
+    "root_cause": "constraint_caused_wrong_parsing"
+  },
+  {
+    "task_id": "LiveCodeBench/abc360_c",
+    "constraint_removed": "1 <= N <= 10^5",
+    "constraint_type": "size_bound",
+    "orig_failure": "WrongAnswer: expected '35', got '87' — original simply moved cheapest items in a box, ignoring that some items may need to move to boxes that currently have no item (the item-to-box permutation cycle structure)",
+    "code_change": "Rewrote using cycle-detection: sum(cycle) + (len-2)*min_in_cycle, or use global minimum as helper",
+    "root_cause": "constraint_anchored_wrong_assumption"
+  },
+  {
+    "task_id": "LiveCodeBench/abc399_d",
+    "constraint_removed": "The sum of N over all test cases is at most 2*10^5.",
+    "constraint_type": "size_bound",
+    "orig_failure": "WrongAnswer: expected '1\\n0\\n4', got '1\\n0\\n5' — checking adjacency among the 4 positions was wrong; needed to verify the 4 positions can split into TWO adjacent pairs with same-couple members",
+    "code_change": "Added can_form_two_adjacent_pairs() that checks all pairings of 4 positions ensuring each pair has same couple",
+    "root_cause": "simpler_problem_better_solved"
+  },
+  {
+    "task_id": "LiveCodeBench/3206",
+    "constraint_removed": "1 <= n, m <= 100",
+    "constraint_type": "size_bound",
+    "orig_failure": "WrongAnswer (ValueError crash: tried to parse bracket-format input with space splitting)",
+    "code_change": "Switched from input().split() to bracket-stripping parser that handles '[4,3,2,3,1]' format",
+    "root_cause": "constraint_caused_wrong_parsing"
+  },
+  {
+    "task_id": "LiveCodeBench/abc367_e",
+    "constraint_removed": "0 <= K <= 10^18",
+    "constraint_type": "value_range",
+    "orig_failure": "Timeout — original code detected cycle by storing full array states as dict keys; for K=10^18 this could store millions of states before finding cycle",
+    "code_change": "Rewrote using per-element cycle detection on the permutation X rather than whole-array state hashing",
+    "root_cause": "constraint_anchored_wrong_assumption"
+  },
+  {
+    "task_id": "LiveCodeBench/abc319_e",
+    "constraint_removed": "1 <= P_i <= 8 (bus period bound) and \"Note that if he arrives at a bus stop exactly at the departure time of a bus, he can take that bus.\"",
+    "constraint_type": "value_range",
+    "orig_failure": "WrongAnswer: off by one on one test case — original DP-based approach computed LCM cycle and propagated state modulo cycle length, but LCM can be very large causing state overflow and off-by-one in next_departure calculation",
+    "code_change": "Replaced DP precomputation with direct per-query simulation: for each query, simulate greedily from bus stop 1 through N",
+    "root_cause": "constraint_anchored_wrong_assumption"
+  },
+  {
+    "task_id": "LiveCodeBench/3411",
+    "constraint_removed": "0 <= queries[i][0] <= queries[i][1] <= 10^15",
+    "constraint_type": "value_range",
+    "orig_failure": "WrongAnswer (crash: tried to parse space-separated integers but input is bracketed list format)",
+    "code_change": "Switched from line.split() integer parsing to ast.literal_eval-based parsing; replaced O(n^2) summing with prebuilt big_nums array",
+    "root_cause": "constraint_caused_wrong_parsing"
+  },
+  {
+    "task_id": "LiveCodeBench/3292",
+    "constraint_removed": "1 <= changeIndices[i] <= n",
+    "constraint_type": "value_range",
+    "orig_failure": "WrongAnswer (crash: input was bracketed list format but orig_code used stdin line-by-line int parsing)",
+    "code_change": "Rewrote input parsing to handle bracketed arrays; replaced faulty greedy scheduling with correct backward assignment algorithm",
+    "root_cause": "constraint_caused_wrong_parsing"
+  },
+  {
+    "task_id": "LiveCodeBench/abc328_e",
+    "constraint_removed": "0 <= w_i < K (edge weight bound) and \"The given graph is simple and connected.\"",
+    "constraint_type": "input_format",
+    "orig_failure": "Timeout — original code iterated over all combinations of edges to find minimum spanning tree with target weight, exponential complexity",
+    "code_change": "Switched from exhaustive combination search to using itertools.combinations more efficiently",
+    "root_cause": "simpler_problem_better_solved"
+  },
+  {
+    "task_id": "LiveCodeBench/abc396_f",
+    "constraint_removed": "0 <= A_i < M",
+    "constraint_type": "value_range",
+    "orig_failure": "WrongAnswer: expected '7\\n3\\n3\\n1\\n1\\n5', got '8\\n4\\n4\\n2\\n2\\n6' — Fenwick tree inversion count was off by 1 (used B[i]+1 as 1-indexed key but range_query was wrong)",
+    "code_change": "Replaced Fenwick-tree O(N log N) approach with O(N^2) naive inversion count, removing the indexing bug",
+    "root_cause": "constraint_anchored_wrong_assumption"
+  },
+  {
+    "task_id": "LiveCodeBench/abc373_e",
+    "constraint_removed": "sum(A_i) <= K",
+    "constraint_type": "value_range",
+    "orig_failure": "WrongAnswer: expected '2 -1 1 -1 0', got '2 -1 0 -1 0' — original counted candidates with strictly more votes as 'beating', but correctly determining a guaranteed win needs to simulate worst-case distribution of remaining votes",
+    "code_change": "Added worst-case simulation: distribute remaining votes to best opponents, then check if candidate still ranks in top M",
+    "root_cause": "constraint_anchored_wrong_assumption"
+  },
+  {
+    "task_id": "LiveCodeBench/abc318_d",
+    "constraint_removed": "\"The endpoints of the chosen edges are pairwise distinct.\" (matching constraint)",
+    "constraint_type": "other",
+    "orig_failure": "WrongAnswer: expected '13', got '0' — original bitmask DP tracked which vertices were used but initialized incorrectly (dp[0]=0 with no base transitions), returning 0 for all cases",
+    "code_change": "Fixed bitmask DP to correctly enumerate pairs and build up valid matchings",
+    "root_cause": "simpler_problem_better_solved"
+  },
+  {
+    "task_id": "LiveCodeBench/abc387_f",
+    "constraint_removed": "\"modulo 998244353\" from problem statement",
+    "constraint_type": "other",
+    "orig_failure": "WrongAnswer: expected '6', got '9' — original Kosaraju SCC algorithm + topological ordering computed wrong number of valid assignments (overcounted by not applying modular constraint correctly)",
+    "code_change": "Switched to Tarjan SCC algorithm with corrected counting of valid sequence assignments per SCC",
+    "root_cause": "stochastic"
+  },
+  {
+    "task_id": "LiveCodeBench/2881",
+    "constraint_removed": "separator is a character from the string '.,|$#@'",
+    "constraint_type": "input_format",
+    "orig_failure": "WrongAnswer (crash: tried to parse 'separator = \"...\"' inline format, but actual input had separator on a separate line)",
+    "code_change": "Switched from inline-format parser to multi-line parser (words on line 1, separator on line 2)",
+    "root_cause": "constraint_caused_wrong_parsing"
+  },
+  {
+    "task_id": "LiveCodeBench/abc378_g",
+    "constraint_removed": "M is a prime.",
+    "constraint_type": "other",
+    "orig_failure": "WrongAnswer: expected '10', got '60' — original hook-length formula was applied without modular arithmetic when M is given, leading to wrong remainder",
+    "code_change": "Switched from hook-length formula (which requires M to be prime for modular inverse) to direct DP counting without assuming prime M",
+    "root_cause": "constraint_anchored_wrong_assumption"
+  },
+  {
+    "task_id": "LiveCodeBench/abc384_g",
+    "constraint_removed": "1 <= X_k, Y_k <= N",
+    "constraint_type": "value_range",
+    "orig_failure": "WrongAnswer: expected '1\\n4\\n2\\n6', got '1\\n5\\n2\\n8' — precomputed 2D prefix sum DP had off-by-one in sum accumulation (accumulated over all (i,j) but double-counted some terms)",
+    "code_change": "Replaced prefix-sum DP with direct O(X*Y) nested loop per query",
+    "root_cause": "simpler_problem_better_solved"
+  },
+  {
+    "task_id": "LiveCodeBench/abc308_f",
+    "constraint_removed": "1 <= N,M <= 2*10^5",
+    "constraint_type": "size_bound",
+    "orig_failure": "WrongAnswer: expected '37', got '38' — greedy assigned highest-discount coupon to cheapest qualifying item rather than most expensive qualifying item",
+    "code_change": "Switched from per-coupon greedy (apply to cheapest qualifying item) to globally enumerate all (savings, coupon, item) pairs and pick greedily",
+    "root_cause": "constraint_anchored_wrong_assumption"
+  },
+  {
+    "task_id": "LiveCodeBench/3708",
+    "constraint_removed": "2 <= n == grid.length <= 50",
+    "constraint_type": "size_bound",
+    "orig_failure": "WrongAnswer (crash: row_str.split(',') failed because input rows used ', ' with space, not just ',')",
+    "code_change": "Replaced split(',') parser with character-by-character parser that handles spaces; also corrected zigzag traversal algorithm",
+    "root_cause": "constraint_caused_wrong_parsing"
+  },
+  {
+    "task_id": "LiveCodeBench/abc340_c",
+    "constraint_removed": "2 <= N <= 10^17",
+    "constraint_type": "size_bound",
+    "orig_failure": "Timeout — original recursive function lacked memoization, recomputed solve(n//2) and solve((n+1)//2) repeatedly (exponential calls for large N)",
+    "code_change": "Added memoization dict to recursive function",
+    "root_cause": "constraint_anchored_wrong_assumption"
+  },
+  {
+    "task_id": "LiveCodeBench/abc352_c",
+    "constraint_removed": "1 <= A_i <= B_i <= 10^9",
+    "constraint_type": "value_range",
+    "orig_failure": "WrongAnswer: expected '18', got '19' — original used formula total_A - min_A + max_B which is incorrect for general tree of giants (only works for specific orderings)",
+    "code_change": "Switched to sorting by (A_i - B_i) descending and simulating cumulative shoulder heights",
+    "root_cause": "constraint_anchored_wrong_assumption"
+  },
+  {
+    "task_id": "LiveCodeBench/abc367_g",
+    "constraint_removed": "0 <= A_i < 2^20",
+    "constraint_type": "value_range",
+    "orig_failure": "Timeout — original DP used 2D array prev[MAX_XOR][M] of size 2^20 * M, causing memory and time overhead from iterating full XOR space",
+    "code_change": "Replaced 2D array DP with sparse defaultdict-based DP, only tracking reachable XOR values",
+    "root_cause": "constraint_anchored_wrong_assumption"
+  },
+  {
+    "task_id": "LiveCodeBench/3550",
+    "constraint_removed": "3 <= m == board.length <= 100",
+    "constraint_type": "size_bound",
+    "orig_failure": "WrongAnswer (crash: read 'm' then individual rows with input(), but actual input was single-line bracketed 2D array)",
+    "code_change": "Replaced row-by-row input() with eval() on a single bracketed 2D array line",
+    "root_cause": "constraint_caused_wrong_parsing"
+  },
+  {
+    "task_id": "LiveCodeBench/abc342_d",
+    "constraint_removed": "0 <= A_i <= 2*10^5",
+    "constraint_type": "value_range",
+    "orig_failure": "WrongAnswer: expected '6', got '2' — original ignored A_i = 0 (square-free part of 0 is 0, and pairs of zeros are valid since 0*0=0 is a perfect square), undercounting pairs",
+    "code_change": "Added special handling for zero: track zero_count separately and add zero_count*(zero_count-1)//2 to result",
+    "root_cause": "constraint_anchored_wrong_assumption"
+  },
+  {
+    "task_id": "LiveCodeBench/3685",
+    "constraint_removed": "-100 <= nums[i] <= 100",
+    "constraint_type": "value_range",
+    "orig_failure": "WrongAnswer (crash: tried to parse bracket-format input with space splitting)",
+    "code_change": "Switched from input().split() to bracket-stripping with split(',') for '[1,2,3]' format",
+    "root_cause": "constraint_caused_wrong_parsing"
+  },
+  {
+    "task_id": "LiveCodeBench/3680",
+    "constraint_removed": "All elements of nums are unique.",
+    "constraint_type": "uniqueness",
+    "orig_failure": "WrongAnswer (crash: tried to parse bracket-format input with input().split())",
+    "code_change": "Switched from space-split parsing to eval/ast-based parsing; changed UnionFind from fixed-size array to dict-based for flexibility",
+    "root_cause": "constraint_caused_wrong_parsing"
+  },
+  {
+    "task_id": "LiveCodeBench/abc375_c",
+    "constraint_removed": "<= 3000 from 'N is an even number between 2 and 3000, inclusive'",
+    "constraint_type": "size_bound",
+    "orig_failure": "WrongAnswer: got mirrored/transposed output — original rotation formula mapped (x,y) -> (N-1-x, y) instead of correct (x-1,y-1) -> (y-1, N-x) using 1-indexed coordinates",
+    "code_change": "Rewrote rotation to correctly use 1-indexed layer loops with proper (x,y) -> (y, N+1-x) 90-degree rotation formula",
+    "root_cause": "stochastic"
+  },
+  {
+    "task_id": "LiveCodeBench/arc189_c",
+    "constraint_removed": "P and Q are permutations of (1, 2, ..., N).",
+    "constraint_type": "input_format",
+    "orig_failure": "WrongAnswer: expected '4', got '-1' — original BFS on tuple states called undefined is_target_state() function outside the solve() scope, causing NameError or using wrong target check logic",
+    "code_change": "Rewrote with proper goal detection inline in BFS loop; added N<=10 guard with fallback for large N",
+    "root_cause": "stochastic"
+  },
+  {
+    "task_id": "LiveCodeBench/abc341_b",
+    "constraint_removed": "1 <= T_i <= S_i <= 10^9 (exchange rate constraint guaranteeing T >= S would mean no exchange improves — but actually T<=S so exchanges are always beneficial)",
+    "constraint_type": "value_range",
+    "orig_failure": "WrongAnswer: expected '5', got '3' — original greedy computed num_exchanges = a[i]//s then updated once; missed that T_i can be larger than S_i making it beneficial to do multiple rounds",
+    "code_change": "Rewrote as exhaustive search over all possible exchange counts; also correctly handled multi-step currency chains",
+    "root_cause": "constraint_anchored_wrong_assumption"
+  },
+  {
+    "task_id": "LiveCodeBench/abc355_d",
+    "constraint_removed": "All input values are integers.",
+    "constraint_type": "input_format",
+    "orig_failure": "WrongAnswer: expected '2', got '1' — original intersection check used strict inequality max(l1,l2) < min(r1,r2), missing the endpoint-touch case",
+    "code_change": "Switched to event-based sweep with end events before start events at same position, correctly counting intersections including endpoint-touch",
+    "root_cause": "constraint_anchored_wrong_assumption"
+  },
+  {
+    "task_id": "LiveCodeBench/3346",
+    "constraint_removed": "s consists only of lowercase English letters.",
+    "constraint_type": "input_format",
+    "orig_failure": "WrongAnswer: expected '\"aaaz\"', got 'aaaaaa' — original tried to change characters with no budget left (remaining_distance was computed against unchanged chars = 0), not tracking remaining budget correctly",
+    "code_change": "Added remaining_budget tracking: deduct actual cost from budget before moving to next position",
+    "root_cause": "simpler_problem_better_solved"
+  },
+  {
+    "task_id": "LiveCodeBench/abc350_d",
+    "constraint_removed": "The pairs (A_i, B_i) are distinct.",
+    "constraint_type": "uniqueness",
+    "orig_failure": "WrongAnswer (crash: tried to re-read stdin for a second pass but stdin was already consumed)",
+    "code_change": "Completely rewrote: store edges list then pass to BFS-based connected component finder, computing answer as sum over components of (max_edges - current_edges)",
+    "root_cause": "constraint_caused_wrong_parsing"
+  },
+  {
+    "task_id": "LiveCodeBench/3164",
+    "constraint_removed": "1 <= words.length <= 100",
+    "constraint_type": "size_bound",
+    "orig_failure": "WrongAnswer (crash: input was bracketed list format but code called input() expecting space-separated tokens)",
+    "code_change": "Switched input parsing to ast.literal_eval from bracketed format; also fixed consecutive prev counting logic",
+    "root_cause": "constraint_caused_wrong_parsing"
+  },
+  {
+    "task_id": "LiveCodeBench/abc328_c",
+    "constraint_removed": "1 <= l_i <= r_i <= N",
+    "constraint_type": "value_range",
+    "orig_failure": "WrongAnswer: expected '2\\n2\\n0\\n0', got '2\\n2\\n1\\n0' — prefix array indexing off by one: used prefix[r-1] - prefix[l-1] which overcounted or undercounted by one position",
+    "code_change": "Fixed to use prefix[r] - prefix[l] which correctly counts pairs in range [l, r-1]",
+    "root_cause": "constraint_anchored_wrong_assumption"
+  },
+  {
+    "task_id": "LiveCodeBench/abc344_d",
+    "constraint_removed": "A_i is an integer between 1 and 10, inclusive.",
+    "constraint_type": "value_range",
+    "orig_failure": "WrongAnswer: expected '2', got '-1' — original DP had wrong dimension order (dp[len(T)+1][N+1] vs correct dp[N+1][len(T)+1]) leading to wrong transitions",
+    "code_change": "Swapped DP table dimensions from [len(T)][N] to [N][len(T)] and fixed base case to dp[0][0]=0",
+    "root_cause": "simpler_problem_better_solved"
+  }
+]

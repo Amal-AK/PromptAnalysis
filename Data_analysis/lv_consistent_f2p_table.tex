@@ -1,0 +1,243 @@
+\documentclass{article}
+\usepackage[margin=0.9in]{geometry}
+\usepackage{booktabs}
+\usepackage{colortbl}
+\usepackage{xcolor}
+\usepackage{array}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{longtable}
+
+\definecolor{cleanrow}{RGB}{230,255,230}
+\definecolor{mixedrow}{RGB}{255,245,220}
+
+\begin{document}
+\small
+
+% ─────────────────────────────────────────────────────────
+% TABLE 1 — Summary by LV change type
+% ─────────────────────────────────────────────────────────
+\begin{table}[ht]
+\centering
+\caption{Aggregated Fail$\to$Pass signal across 69 LCB problems on which LV mutations caused a flip in at least 2 of 10 models, broken down by mutation change type. ``Clean tasks'' are problems where no model was harmed (P$\to$F\,=\,0). Total F$\to$P and P$\to$F aggregate model–task pairs.}
+\label{tab:lv_by_change_type}
+\begin{tabular}{lrrrr}
+\toprule
+\textbf{LV Change Type} & \textbf{Tasks} & \textbf{Clean} & \textbf{Total F$\to$P} & \textbf{Total P$\to$F} \\
+\midrule
+Terminology / variable rename  & 33 & 18 & 75 & 19 \\
+Task description rephrasing    & 27 & 11 & 58 & 25 \\
+I/O description change         &  6 &  3 & 14 &  3 \\
+Domain noun substitution       &  2 &  0 &  5 &  3 \\
+Other                          &  1 &  1 &  2 &  0 \\
+\midrule
+\textbf{Total}                 & \textbf{69} & \textbf{33} & \textbf{154} & \textbf{50} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\medskip
+
+% ─────────────────────────────────────────────────────────
+% TABLE 2 — LV vs US head-to-head comparison
+% ─────────────────────────────────────────────────────────
+\begin{table}[ht]
+\centering
+\caption{Comparison of cross-model consistent Fail$\to$Pass flips on LCB between LV (lexical vagueness) and US (underspecification) mutations. Both use 9--10 models evaluated on 1000 LCB problems.}
+\label{tab:lv_vs_us_consistent}
+\begin{tabular}{lrrrr}
+\toprule
+\textbf{Metric} & \textbf{LV} & \textbf{US} \\
+\midrule
+Models evaluated                        & 10  &  9 \\
+Tasks flipping F$\to$P in $\geq$2 models & 69  & 27 \\
+\quad of which: clean (P$\to$F\,=\,0)  & 33  & 14 \\
+\quad of which: mixed (P$\to$F\,$\geq$\,1) & 36 & 13 \\
+Tasks flipping F$\to$P in $\geq$3 models & 15  &  3 \\
+Tasks flipping F$\to$P in $\geq$4 models &  1  &  0 \\
+Total F$\to$P model--task pairs         & 154 & 57 \\
+Total P$\to$F model--task pairs         &  50 & 16 \\
+F$\to$P / P$\to$F ratio (consistent tasks) & 3.08 & 3.56 \\
+\midrule
+Dominant change type                    & Terminology/rename (48\%) & Value range (44\%) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\medskip
+
+% ─────────────────────────────────────────────────────────
+% TABLE 3 — Per-task LV F→P >= 2 models (full list)
+% ─────────────────────────────────────────────────────────
+\begin{longtable}{llrrrp{4.5cm}}
+\caption{LCB problems on which LV mutations caused a Fail$\to$Pass transition in at least 2 of 10 models, sorted by number of models helped. \colorbox{cleanrow}{Green}: no model harmed. \colorbox{mixedrow}{Yellow}: at least one model also flipped P$\to$F.}
+\label{tab:lv_consistent_f2p} \\
+\toprule
+\textbf{Task} & \textbf{Change Type} & \textbf{F$\to$P} & \textbf{P$\to$F} & \textbf{Net} & \textbf{What Changed} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Task} & \textbf{Change Type} & \textbf{F$\to$P} & \textbf{P$\to$F} & \textbf{Net} & \textbf{What Changed} \\
+\midrule
+\endhead
+\midrule \multicolumn{6}{r}{\textit{Continued on next page}} \\
+\endfoot
+\bottomrule
+\endlastfoot
+
+% ── 4-model flip ──
+\rowcolor{mixedrow}
+2873          & terminology/rename & 4 & 1 & $+3$ & gather\_pairs routine name; ``prime pair'' $\to$ ``prime number pair'' \\
+\addlinespace[2pt]
+
+% ── 3-model flips, clean ──
+\rowcolor{cleanrow}
+arc188\_b     & terminology/rename & 3 & 0 & $+3$ & variable/term renames throughout \\
+\rowcolor{cleanrow}
+abc342\_d     & terminology/rename & 3 & 0 & $+3$ & ``sequence of integers'' $\to$ ``list of values''; ``square number'' $\to$ ``square'' \\
+\rowcolor{cleanrow}
+abc398\_c     & task\_description  & 3 & 0 & $+3$ & task phrasing generalised \\
+\rowcolor{cleanrow}
+abc344\_c     & terminology/rename & 3 & 0 & $+3$ & key variable/domain terms renamed \\
+\rowcolor{cleanrow}
+abc349\_a     & terminology/rename & 3 & 0 & $+3$ & variable names changed \\
+\rowcolor{cleanrow}
+abc308\_c     & io\_description    & 3 & 0 & $+3$ & I/O description rephrased \\
+\addlinespace[2pt]
+
+% ── 3-model flips, mixed ──
+\rowcolor{mixedrow}
+abc371\_a     & io\_description    & 3 & 1 & $+2$ & output format description changed \\
+\rowcolor{mixedrow}
+abc333\_b     & task\_description  & 3 & 1 & $+2$ & task goal rephrased \\
+\rowcolor{mixedrow}
+abc399\_c     & domain\_noun       & 3 & 1 & $+2$ & domain nouns substituted \\
+\rowcolor{mixedrow}
+abc357\_a     & task\_description  & 3 & 1 & $+2$ & task phrasing softened \\
+\rowcolor{mixedrow}
+abc396\_f     & terminology/rename & 3 & 1 & $+2$ & function/variable names changed \\
+\rowcolor{mixedrow}
+abc391\_f     & terminology/rename & 3 & 2 & $+1$ & key terms renamed \\
+\rowcolor{mixedrow}
+abc314\_d     & terminology/rename & 3 & 2 & $+1$ & variable renames \\
+\rowcolor{mixedrow}
+abc388\_b     & task\_description  & 3 & 2 & $+1$ & task description generalised \\
+\addlinespace[2pt]
+
+% ── 2-model flips, clean ──
+\rowcolor{cleanrow}
+abc365\_e     & terminology/rename & 2 & 0 & $+2$ & term renames \\
+\rowcolor{cleanrow}
+abc372\_e     & terminology/rename & 2 & 0 & $+2$ & variable renames \\
+\rowcolor{cleanrow}
+1883\_B       & terminology/rename & 2 & 0 & $+2$ & variable/term renames \\
+\rowcolor{cleanrow}
+abc318\_b     & io\_description    & 2 & 0 & $+2$ & I/O description changed \\
+\rowcolor{cleanrow}
+abc400\_e     & task\_description  & 2 & 0 & $+2$ & task phrasing generalised \\
+\rowcolor{cleanrow}
+2728          & terminology/rename & 2 & 0 & $+2$ & variable/term renames \\
+\rowcolor{cleanrow}
+abc374\_c     & task\_description  & 2 & 0 & $+2$ & task description rephrased \\
+\rowcolor{cleanrow}
+abc337\_c     & terminology/rename & 2 & 0 & $+2$ & variable renames \\
+\rowcolor{cleanrow}
+3411          & terminology/rename & 2 & 0 & $+2$ & term/variable renames \\
+\rowcolor{cleanrow}
+abc367\_a     & task\_description  & 2 & 0 & $+2$ & task phrasing changed \\
+\rowcolor{cleanrow}
+arc182\_e     & terminology/rename & 2 & 0 & $+2$ & variable renames \\
+\rowcolor{cleanrow}
+abc367\_f     & terminology/rename & 2 & 0 & $+2$ & variable renames \\
+\rowcolor{cleanrow}
+abc339\_a     & io\_description    & 2 & 0 & $+2$ & \texttt{..} $\to$ \texttt{.} (char escaping) \\
+\rowcolor{cleanrow}
+abc335\_b     & terminology/rename & 2 & 0 & $+2$ & term renames \\
+\rowcolor{cleanrow}
+abc303\_a     & terminology/rename & 2 & 0 & $+2$ & variable renames \\
+\rowcolor{cleanrow}
+abc368\_b     & terminology/rename & 2 & 0 & $+2$ & term renames \\
+\rowcolor{cleanrow}
+3676          & task\_description  & 2 & 0 & $+2$ & task phrasing generalised \\
+\rowcolor{cleanrow}
+abc359\_b     & terminology/rename & 2 & 0 & $+2$ & variable renames \\
+\rowcolor{cleanrow}
+abc378\_b     & other              & 2 & 0 & $+2$ & minor phrasing change \\
+\rowcolor{cleanrow}
+abc355\_d     & task\_description  & 2 & 0 & $+2$ & task description rephrased \\
+\rowcolor{cleanrow}
+abc348\_c     & task\_description  & 2 & 0 & $+2$ & task goal rephrased \\
+\rowcolor{cleanrow}
+abc389\_f     & task\_description  & 2 & 0 & $+2$ & task phrasing changed \\
+\rowcolor{cleanrow}
+abc302\_e     & terminology/rename & 2 & 0 & $+2$ & variable renames \\
+\rowcolor{cleanrow}
+abc344\_d     & task\_description  & 2 & 0 & $+2$ & task description generalised \\
+\rowcolor{cleanrow}
+arc196\_a     & terminology/rename & 2 & 0 & $+2$ & term renames \\
+\rowcolor{cleanrow}
+3507          & task\_description  & 2 & 0 & $+2$ & task phrasing changed \\
+\rowcolor{cleanrow}
+abc363\_a     & task\_description  & 2 & 0 & $+2$ & task description rephrased \\
+\addlinespace[2pt]
+
+% ── 2-model flips, mixed ──
+\rowcolor{mixedrow}
+abc360\_b     & task\_description  & 2 & 1 & $+1$ & task phrasing generalised \\
+\rowcolor{mixedrow}
+abc307\_b     & task\_description  & 2 & 1 & $+1$ & task description changed \\
+\rowcolor{mixedrow}
+abc328\_c     & terminology/rename & 2 & 1 & $+1$ & variable renames \\
+\rowcolor{mixedrow}
+abc363\_b     & io\_description    & 2 & 1 & $+1$ & I/O description changed \\
+\rowcolor{mixedrow}
+abc344\_b     & terminology/rename & 2 & 1 & $+1$ & term renames \\
+\rowcolor{mixedrow}
+abc341\_e     & terminology/rename & 2 & 1 & $+1$ & variable renames \\
+\rowcolor{mixedrow}
+abc326\_b     & task\_description  & 2 & 1 & $+1$ & task phrasing softened \\
+\rowcolor{mixedrow}
+arc181\_d     & terminology/rename & 2 & 1 & $+1$ & term renames \\
+\rowcolor{mixedrow}
+abc357\_b     & terminology/rename & 2 & 1 & $+1$ & variable/term renames \\
+\rowcolor{mixedrow}
+abc386\_c     & task\_description  & 2 & 1 & $+1$ & task description rephrased \\
+\rowcolor{mixedrow}
+abc332\_a     & terminology/rename & 2 & 1 & $+1$ & variable renames \\
+\rowcolor{mixedrow}
+abc301\_d     & terminology/rename & 2 & 1 & $+1$ & term renames \\
+\rowcolor{mixedrow}
+arc185\_c     & terminology/rename & 2 & 1 & $+1$ & variable renames \\
+\rowcolor{mixedrow}
+abc371\_e     & terminology/rename & 2 & 1 & $+1$ & variable renames \\
+\rowcolor{mixedrow}
+abc304\_c     & task\_description  & 2 & 1 & $+1$ & task phrasing changed \\
+\rowcolor{mixedrow}
+arc194\_e     & task\_description  & 2 & 1 & $+1$ & task description generalised \\
+\rowcolor{mixedrow}
+abc400\_a     & io\_description    & 2 & 1 & $+1$ & I/O description changed \\
+\rowcolor{mixedrow}
+abc366\_a     & task\_description  & 2 & 2 & $\phantom{+}0$ & task phrasing changed \\
+\rowcolor{mixedrow}
+abc386\_f     & task\_description  & 2 & 2 & $\phantom{+}0$ & task description generalised \\
+\rowcolor{mixedrow}
+abc346\_c     & terminology/rename & 2 & 2 & $\phantom{+}0$ & variable renames \\
+\rowcolor{mixedrow}
+abc302\_d     & task\_description  & 2 & 2 & $\phantom{+}0$ & task phrasing changed \\
+\rowcolor{mixedrow}
+arc195\_a     & terminology/rename & 2 & 2 & $\phantom{+}0$ & term renames \\
+\rowcolor{mixedrow}
+abc339\_b     & domain\_noun       & 2 & 2 & $\phantom{+}0$ & domain nouns substituted \\
+\rowcolor{mixedrow}
+abc325\_c     & task\_description  & 2 & 2 & $\phantom{+}0$ & task description changed \\
+\rowcolor{mixedrow}
+abc347\_c     & task\_description  & 2 & 2 & $\phantom{+}0$ & task phrasing generalised \\
+\rowcolor{mixedrow}
+abc321\_d     & task\_description  & 2 & 2 & $\phantom{+}0$ & task description rephrased \\
+\rowcolor{mixedrow}
+abc386\_a     & task\_description  & 2 & 3 & $-1$ & task phrasing changed \\
+
+\end{longtable}
+
+\end{document}
