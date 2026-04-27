@@ -1,6 +1,5 @@
 # Replication Package — *When Under-Specified Prompts Write Correct Code*
 
-> **When Under-Specified Prompts Write Correct Code: An Exploratory Study on How Prompt Wording and Structure Relates to Code Correctness in LLM-based Code Generation**
 
 This repository contains the full replication package for the paper: datasets, mutation files, inference results for all 10 evaluated models, analysis scripts, and generated figures.
 
